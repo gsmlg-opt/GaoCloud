@@ -1,9 +1,9 @@
 package memoryzone
 
 import (
-	"g53"
-	"g53/domaintree"
-	"vanguard/resolver/auth/zone"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/g53/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
 )
 
 const wildcardMark = domaintree.NF_USER1

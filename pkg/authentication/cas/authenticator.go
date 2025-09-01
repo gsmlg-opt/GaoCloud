@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"net/url"
 
-	resterr "gorest/error"
+	resterr "github.com/gsmlg-opt/GaoCloud/gorest/error"
 )
 
 type Authenticator struct {

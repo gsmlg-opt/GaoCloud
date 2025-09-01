@@ -1,15 +1,15 @@
 package resolver
 
 import (
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/resolver/auth"
-	"vanguard/resolver/chain"
-	"vanguard/resolver/fakeauth"
-	"vanguard/resolver/forwarder"
-	"vanguard/resolver/querysource"
-	"vanguard/resolver/recursor"
-	"vanguard/resolver/stub"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/chain"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/fakeauth"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/forwarder"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/querysource"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/recursor"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/stub"
 )
 
 const (

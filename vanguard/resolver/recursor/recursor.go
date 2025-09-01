@@ -7,14 +7,14 @@ import (
 	"sort"
 	"time"
 
-	"g53"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/logger"
-	"vanguard/resolver/chain"
-	"vanguard/resolver/querysource"
-	"vanguard/util"
-	view "vanguard/viewselector"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/chain"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/querysource"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/util"
+	view "github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 var errTooDepQuery = errors.New("query exceed depth limit")

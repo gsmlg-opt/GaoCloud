@@ -5,7 +5,7 @@ import (
 
 	"k8s.io/apimachinery/pkg/runtime/schema"
 
-	"gok8s/cache"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache"
 )
 
 const (

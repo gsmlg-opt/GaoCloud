@@ -3,12 +3,11 @@ package services
 import (
 	"context"
 
-	"zke/core/pki"
-	"zke/pkg/hosts"
-	"zke/pkg/log"
-	"zke/types"
-
-	"cement/errgroup"
+	"github.com/gsmlg-opt/GaoCloud/cement/errgroup"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 )
 
 func RunControlPlane(ctx context.Context, controlHosts []*hosts.Host, prsMap map[string]types.PrivateRegistry, cpNodePlanMap map[string]types.ZKENodePlan, alpineImage string, certMap map[string]pki.CertificatePKI) error {

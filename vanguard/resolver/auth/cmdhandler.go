@@ -4,10 +4,10 @@ import (
 	"bytes"
 	"strings"
 
-	"cement/domaintree"
-	"g53"
-	"vanguard/httpcmd"
-	zn "vanguard/resolver/auth/zone"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	zn "github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
 )
 
 type AddAuthZone struct {

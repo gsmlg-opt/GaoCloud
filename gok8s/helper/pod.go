@@ -9,7 +9,7 @@ import (
 	corev1 "k8s.io/api/core/v1"
 	k8stypes "k8s.io/apimachinery/pkg/types"
 
-	"gok8s/cache"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache"
 )
 
 //copy code from k8s.io/kubernetes/pkg/printers

@@ -3,7 +3,7 @@ package forwarder
 import (
 	"time"
 
-	"vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
 )
 
 const (

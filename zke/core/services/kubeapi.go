@@ -3,10 +3,10 @@ package services
 import (
 	"context"
 
-	"zke/core/pki"
-	"zke/pkg/docker"
-	"zke/pkg/hosts"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/docker"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 )
 
 func runKubeAPI(ctx context.Context, host *hosts.Host, prsMap map[string]types.PrivateRegistry, kubeAPIProcess types.Process, alpineImage string, certMap map[string]pki.CertificatePKI) error {

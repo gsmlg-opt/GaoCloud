@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"zke/pkg/log"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 
 	"github.com/coreos/go-semver/semver"
 	ref "github.com/docker/distribution/reference"

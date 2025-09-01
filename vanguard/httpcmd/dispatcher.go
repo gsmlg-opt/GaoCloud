@@ -1,8 +1,8 @@
 package httpcmd
 
 import (
-	"cement/reflector"
-	"vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/cement/reflector"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 type CmdHandler interface {

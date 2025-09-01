@@ -1,11 +1,11 @@
 package responsetransfer
 
 import (
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/responsetransfer/aaaafilter"
-	"vanguard/responsetransfer/hijack"
-	"vanguard/responsetransfer/sortlist"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/responsetransfer/aaaafilter"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/responsetransfer/hijack"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/responsetransfer/sortlist"
 )
 
 const (

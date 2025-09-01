@@ -3,7 +3,7 @@ package core
 import (
 	"context"
 
-	"zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
 )
 
 func SetUpAuthentication(ctx context.Context, kubeCluster, currentCluster *Cluster, fullState *FullState) {

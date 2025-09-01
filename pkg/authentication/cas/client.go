@@ -7,7 +7,7 @@ import (
 	"net/url"
 	"path"
 
-	"pkg/authentication/session"
+	"github.com/gsmlg-opt/GaoCloud/pkg/authentication/session"
 )
 
 const (

@@ -1,9 +1,9 @@
 package xfr
 
 import (
-	"vanguard/core"
-	"vanguard/resolver/auth"
-	"vanguard/viewselector"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 type XFRHandler struct {

@@ -9,12 +9,12 @@ import (
 	"k8s.io/apimachinery/pkg/util/wait"
 	"k8s.io/client-go/util/workqueue"
 
-	"gok8s/cache"
-	"gok8s/client/apiutil"
-	"gok8s/event"
-	"gok8s/eventsource"
-	"gok8s/handler"
-	"gok8s/predicate"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/apiutil"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/event"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/eventsource"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/handler"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/predicate"
 )
 
 type controller struct {

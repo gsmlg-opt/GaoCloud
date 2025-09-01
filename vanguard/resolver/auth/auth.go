@@ -5,16 +5,16 @@ import (
 	"os"
 	"sync"
 
-	"cement/domaintree"
-	"g53"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/httpcmd"
-	"vanguard/logger"
-	"vanguard/resolver/auth/zone"
-	"vanguard/resolver/chain"
-	"vanguard/util"
-	view "vanguard/viewselector"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/chain"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/util"
+	view "github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 type AuthDataSource struct {

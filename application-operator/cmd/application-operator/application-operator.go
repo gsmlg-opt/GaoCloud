@@ -1,16 +1,15 @@
 package main
 
 import (
-	"cement/log"
-	"gok8s/cache"
-	"gok8s/client"
-	"gok8s/client/config"
-	gok8sctrl "gok8s/controller"
-	"gok8s/predicate"
-	"gok8s/publisher"
-
-	appv1beta1 "application-operator/pkg/apis/app/v1beta1"
-	"application-operator/pkg/controller"
+	"github.com/gsmlg-opt/GaoCloud/application-operator/pkg/apis/app/v1beta1"
+	"github.com/gsmlg-opt/GaoCloud/application-operator/pkg/controller"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/config"
+	gok8sctrl "github.com/gsmlg-opt/GaoCloud/gok8s/controller"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/predicate"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/publisher"
 )
 
 func main() {

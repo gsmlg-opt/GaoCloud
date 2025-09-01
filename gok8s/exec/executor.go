@@ -15,10 +15,10 @@ import (
 	"k8s.io/client-go/rest"
 	"k8s.io/client-go/tools/remotecommand"
 
-	"gok8s/cache"
-	"gok8s/client"
-	"gok8s/controller"
-	"gok8s/predicate"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/controller"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/predicate"
 )
 
 var (

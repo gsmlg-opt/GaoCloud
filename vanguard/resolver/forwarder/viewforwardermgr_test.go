@@ -3,12 +3,12 @@ package forwarder
 import (
 	"testing"
 
-	ut "cement/unittest"
-	"g53"
-	"vanguard/config"
-	"vanguard/httpcmd"
-	"vanguard/logger"
-	view "vanguard/viewselector"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	view "github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 func TestViewFwderCreation(t *testing.T) {

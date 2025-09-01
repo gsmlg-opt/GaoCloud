@@ -3,10 +3,9 @@ package core
 import (
 	"context"
 
-	"zke/pkg/hosts"
-	"zke/pkg/util"
-
-	"cement/errgroup"
+	"github.com/gsmlg-opt/GaoCloud/cement/errgroup"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
 )
 
 func (c *Cluster) CleanDeadLogs(ctx context.Context) error {

@@ -2,16 +2,16 @@ package querylog
 
 import (
 	"bufio"
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 	"net"
 	"os"
 	"strings"
 	"testing"
 	"time"
 
-	ut "cement/unittest"
-	"vanguard/config"
-	"vanguard/core"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 )
 
 const (

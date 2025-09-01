@@ -3,7 +3,7 @@ package util
 import (
 	"strings"
 
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 )
 
 type AnswerType int

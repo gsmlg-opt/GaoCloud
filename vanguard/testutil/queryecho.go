@@ -3,8 +3,8 @@ package testutil
 import (
 	"net"
 
-	"g53"
-	"g53/util"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/g53/util"
 )
 
 type Query struct {

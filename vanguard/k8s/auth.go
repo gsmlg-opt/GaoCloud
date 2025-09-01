@@ -5,14 +5,14 @@ import (
 	"net"
 	"strings"
 
-	"cement/domaintree"
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone/memoryzone"
 	corev1 "k8s.io/api/core/v1"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/resolver/auth"
-	"vanguard/resolver/auth/zone"
-	"vanguard/resolver/auth/zone/memoryzone"
 )
 
 var (

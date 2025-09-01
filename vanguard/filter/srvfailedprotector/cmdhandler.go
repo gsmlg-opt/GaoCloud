@@ -3,7 +3,7 @@ package srvfailedprotector
 import (
 	"sync/atomic"
 
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type SrvFailedProtect struct {

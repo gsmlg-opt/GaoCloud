@@ -3,10 +3,10 @@ package ratelimit
 import (
 	"sync"
 
-	"cement/domaintree"
-	"g53"
-	"vanguard/config"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type NameThrottler struct {

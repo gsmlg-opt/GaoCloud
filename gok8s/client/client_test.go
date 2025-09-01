@@ -12,8 +12,8 @@ import (
 	"k8s.io/apimachinery/pkg/types"
 	"k8s.io/client-go/kubernetes"
 
-	ut "cement/unittest"
-	"gok8s/testenv"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/testenv"
 )
 
 func newDeploy(count int, ns string) *appsv1.Deployment {

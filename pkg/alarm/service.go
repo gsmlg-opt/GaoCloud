@@ -6,9 +6,9 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"github.com/gorilla/websocket"
-	"cement/log"
-	"gorest/resource"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 const (

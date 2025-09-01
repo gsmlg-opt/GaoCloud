@@ -3,8 +3,8 @@ package cache
 import (
 	"sync"
 
-	"vanguard/core"
-	"vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 const defaultTaskChanBuf = 1024

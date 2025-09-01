@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	cementlog "cement/log"
+	cementlog "github.com/gsmlg-opt/GaoCloud/cement/log"
 )
 
 const (

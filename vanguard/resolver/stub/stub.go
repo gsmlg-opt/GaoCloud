@@ -5,16 +5,16 @@ import (
 	"sync"
 	"time"
 
-	"cement/domaintree"
-	"g53"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/httpcmd"
-	"vanguard/logger"
-	"vanguard/resolver/chain"
-	"vanguard/resolver/querysource"
-	"vanguard/util"
-	view "vanguard/viewselector"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/chain"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/querysource"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/util"
+	view "github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 const sendTimeout = 3 * time.Second

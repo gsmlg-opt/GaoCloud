@@ -6,11 +6,11 @@ import (
 	"strconv"
 	"strings"
 
-	"vanguard/cache"
-	"vanguard/httpcmd"
-	"vanguard/resolver/auth"
-	"vanguard/resolver/forwarder"
-	"vanguard/server"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/cache"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/forwarder"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/server"
 )
 
 const (

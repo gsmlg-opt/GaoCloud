@@ -14,10 +14,9 @@ import (
 	"strings"
 	"time"
 
-	"cement/uuid"
-
-	"zke/types"
-	"zke/zcloud/servicemesh/pkg/tls"
+	"github.com/gsmlg-opt/GaoCloud/cement/uuid"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/zcloud/servicemesh/pkg/tls"
 )
 
 const (

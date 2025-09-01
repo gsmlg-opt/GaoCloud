@@ -4,13 +4,13 @@ import (
 	"context"
 	"io/ioutil"
 
-	"zke/core"
-	"zke/core/pki"
-	"zke/pkg/log"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/core"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 
+	cementlog "github.com/gsmlg-opt/GaoCloud/cement/log"
 	"github.com/urfave/cli"
-	cementlog "cement/log"
 	"gopkg.in/yaml.v2"
 )
 

@@ -3,8 +3,8 @@ package querysource
 import (
 	"sync"
 
-	"vanguard/config"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 var gQuerySourceManager *QuerySourceManager

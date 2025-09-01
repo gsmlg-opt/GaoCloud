@@ -14,7 +14,7 @@ import (
 	"k8s.io/apimachinery/pkg/selection"
 	"k8s.io/client-go/tools/cache"
 
-	"gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
 )
 
 var _ client.Reader = &ResourceInformer{}

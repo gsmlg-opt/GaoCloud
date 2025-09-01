@@ -5,7 +5,6 @@ go 1.24.0
 toolchain go1.24.6
 
 require (
-	github.com/coreos/etcd v3.3.10+incompatible
 	github.com/coreos/go-semver v0.3.1
 	github.com/dgrijalva/jwt-go v3.2.0+incompatible
 	github.com/docker/distribution v2.7.1+incompatible
@@ -26,6 +25,7 @@ require (
 	github.com/tektoncd/pipeline v0.10.1
 	github.com/urfave/cli v1.20.0
 	github.com/zsais/go-gin-prometheus v1.0.2
+	go.etcd.io/etcd/v3 v3.5.14
 	golang.org/x/crypto v0.39.0
 	google.golang.org/grpc v1.68.1
 	gopkg.in/gomail.v2 v2.0.0-20160411212932-81ebce5c23df
@@ -57,7 +57,6 @@ require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/cloudwego/base64x v0.1.5 // indirect
 	github.com/containerd/containerd v1.3.0 // indirect
-	github.com/coreos/bbolt v0.0.0-00010101000000-000000000000 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/docker/go-units v0.4.0 // indirect
 	github.com/emicklei/go-restful/v3 v3.11.0 // indirect
@@ -143,12 +142,10 @@ require (
 	sigs.k8s.io/yaml v1.4.0 // indirect
 )
 
-replace (
-	github.com/coreos/bbolt => go.etcd.io/bbolt v1.3.11
-	github.com/coreos/go-systemd => github.com/coreos/go-systemd/v22 v22.0.0
-	go.etcd.io/bbolt => go.etcd.io/bbolt v1.3.11
-	google.golang.org/grpc => google.golang.org/grpc v1.26.0
-	helm.sh/helm => github.com/helm/helm v3.0.0-alpha.2.0.20190820153828-fba311ba2362+incompatible
-)
+replace github.com/coreos/bbolt => go.etcd.io/bbolt v1.3.3
 
 exclude github.com/coreos/bbolt v0.0.0-00010101000000-000000000000
+
+replace github.com/gsmlg-opt/GaoCloud/gok8s => ./gok8s
+
+replace google.golang.org/grpc => google.golang.org/grpc v1.59.0

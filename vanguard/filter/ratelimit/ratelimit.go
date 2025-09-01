@@ -1,8 +1,8 @@
 package ratelimit
 
 import (
-	"vanguard/config"
-	"vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 )
 
 type RateLimit struct {

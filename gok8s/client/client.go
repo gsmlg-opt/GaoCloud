@@ -21,8 +21,8 @@ import (
 	metricsV1beta1api "k8s.io/metrics/pkg/apis/metrics/v1beta1"
 	metricsclientset "k8s.io/metrics/pkg/client/clientset/versioned"
 
-	"gok8s/client/apiutil"
-	"gok8s/util"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/apiutil"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/util"
 )
 
 var (

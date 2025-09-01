@@ -5,9 +5,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"g53"
-	"g53/util"
-	vutil "vanguard/util"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/g53/util"
+	vutil "github.com/gsmlg-opt/GaoCloud/vanguard/util"
 )
 
 type SafeUDPFwder struct {

@@ -1,8 +1,8 @@
 package chain
 
 import (
-	"vanguard/config"
-	"vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 )
 
 type Resolver interface {

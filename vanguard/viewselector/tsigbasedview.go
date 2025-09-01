@@ -1,9 +1,9 @@
 package viewselector
 
 import (
-	"g53"
-	"vanguard/config"
-	"vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 )
 
 type TSIGKey struct {

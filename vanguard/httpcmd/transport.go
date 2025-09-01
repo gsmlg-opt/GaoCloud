@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"cement/rest"
-	"vanguard/metrics"
+	"github.com/gsmlg-opt/GaoCloud/cement/rest"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/metrics"
 )
 
 type HttpTransport struct {

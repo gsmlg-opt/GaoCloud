@@ -3,10 +3,10 @@ package authentication
 import (
 	"net/http"
 
-	resterr "gorest/error"
-	"pkg/authentication/cas"
-	"pkg/authentication/jwt"
-	"pkg/types"
+	resterr "github.com/gsmlg-opt/GaoCloud/gorest/error"
+	"github.com/gsmlg-opt/GaoCloud/pkg/authentication/cas"
+	"github.com/gsmlg-opt/GaoCloud/pkg/authentication/jwt"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 type Authenticator struct {

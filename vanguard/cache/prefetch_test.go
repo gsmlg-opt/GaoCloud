@@ -4,11 +4,11 @@ import (
 	"testing"
 	"time"
 
-	ut "cement/unittest"
-	"g53"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/logger"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 type dumbResolver struct {

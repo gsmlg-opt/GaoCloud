@@ -3,7 +3,7 @@ package recursor
 import (
 	"errors"
 
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 )
 
 var errNameServerIsOutOfQuery = errors.New("name server isn't parent of query name")

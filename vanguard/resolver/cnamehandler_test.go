@@ -3,12 +3,12 @@ package resolver
 import (
 	"testing"
 
-	ut "cement/unittest"
-	"g53"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/logger"
-	"vanguard/resolver/chain"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/chain"
 )
 
 type dumbHander struct {

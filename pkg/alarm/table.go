@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"sort"
 
-	"kvzoo"
-	"pkg/db"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/pkg/db"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 func genTable(name string) (kvzoo.Table, error) {

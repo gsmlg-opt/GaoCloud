@@ -9,8 +9,8 @@ import (
 	"k8s.io/client-go/kubernetes/scheme"
 	"k8s.io/client-go/rest"
 
-	"gok8s/cache/internal"
-	"gok8s/client/apiutil"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache/internal"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/apiutil"
 )
 
 type Options struct {

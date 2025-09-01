@@ -3,7 +3,7 @@ package querysource
 import (
 	"fmt"
 
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 const DefaultViewForQuery = "*"

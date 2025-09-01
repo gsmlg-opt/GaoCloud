@@ -5,8 +5,8 @@ import (
 	"net"
 	"time"
 
-	"g53"
-	gutil "g53/util"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	gutil "github.com/gsmlg-opt/GaoCloud/g53/util"
 )
 
 var errMalformedResponse = errors.New("response format error")

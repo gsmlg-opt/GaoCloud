@@ -3,10 +3,10 @@ package forwarder
 import (
 	"sync"
 
-	"g53"
-	"vanguard/config"
-	"vanguard/httpcmd"
-	view "vanguard/viewselector"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	view "github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 const (

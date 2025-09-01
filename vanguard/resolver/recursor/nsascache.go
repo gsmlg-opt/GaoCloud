@@ -5,9 +5,9 @@ import (
 	"sync"
 	"time"
 
-	"cement/domaintree"
-	"g53"
-	"vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 const (

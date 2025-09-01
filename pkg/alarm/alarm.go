@@ -3,9 +3,9 @@ package alarm
 import (
 	"time"
 
-	"gorest/resource"
-	eb "pkg/eventbus"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	eb "github.com/gsmlg-opt/GaoCloud/pkg/eventbus"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 type AlarmEvent struct {

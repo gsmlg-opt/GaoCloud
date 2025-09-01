@@ -3,11 +3,11 @@ package aaaafilter
 import (
 	"sync"
 
-	"g53"
-	"vanguard/acl"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/acl"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type aaaaFilter struct {

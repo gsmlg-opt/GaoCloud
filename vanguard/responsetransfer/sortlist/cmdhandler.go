@@ -3,7 +3,7 @@ package sortlist
 import (
 	"strings"
 
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type AddSortList struct {

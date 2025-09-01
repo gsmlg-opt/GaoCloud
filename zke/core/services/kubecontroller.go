@@ -3,9 +3,9 @@ package services
 import (
 	"context"
 
-	"zke/pkg/docker"
-	"zke/pkg/hosts"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/docker"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 )
 
 func runKubeController(ctx context.Context, host *hosts.Host, prsMap map[string]types.PrivateRegistry, controllerProcess types.Process, alpineImage string) error {

@@ -3,7 +3,7 @@ package handler
 import (
 	"time"
 
-	"gok8s/event"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/event"
 )
 
 type Result struct {

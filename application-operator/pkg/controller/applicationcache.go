@@ -17,12 +17,11 @@ import (
 	k8stypes "k8s.io/apimachinery/pkg/types"
 	"k8s.io/client-go/tools/record"
 
-	"cement/log"
-	"cement/slice"
-	"gok8s/client"
-	"gok8s/helper"
-
-	appv1beta1 "application-operator/pkg/apis/app/v1beta1"
+	appv1beta1 "github.com/gsmlg-opt/GaoCloud/application-operator/pkg/apis/app/v1beta1"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/helper"
 )
 
 var (

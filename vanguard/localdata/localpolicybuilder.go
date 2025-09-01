@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"vanguard/util"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/util"
 )
 
 type LocalPolicyType string

@@ -3,10 +3,10 @@ package recursor
 import (
 	"testing"
 
-	ut "cement/unittest"
-	"g53"
-	"g53/util"
-	"vanguard/logger"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/g53/util"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 /*

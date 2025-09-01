@@ -14,14 +14,13 @@ import (
 	"k8s.io/client-go/kubernetes/scheme"
 	"k8s.io/client-go/tools/record"
 
-	"gok8s/cache"
-	"gok8s/client"
-	gok8sctrl "gok8s/controller"
-	"gok8s/event"
-	"gok8s/handler"
-	"gok8s/predicate"
-
-	appv1beta1 "application-operator/pkg/apis/app/v1beta1"
+	appv1beta1 "github.com/gsmlg-opt/GaoCloud/application-operator/pkg/apis/app/v1beta1"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	gok8sctrl "github.com/gsmlg-opt/GaoCloud/gok8s/controller"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/event"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/handler"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/predicate"
 )
 
 type ApplicationManager struct {

@@ -5,9 +5,9 @@ import (
 	"net"
 	"strings"
 
-	"cement/domaintree"
-	"g53"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type AddNameRateLimit struct {

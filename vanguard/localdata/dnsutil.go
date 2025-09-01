@@ -1,8 +1,8 @@
 package localdata
 
 import (
-	"g53"
-	"vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 )
 
 func realQueryName(client *core.Client) *g53.Name {

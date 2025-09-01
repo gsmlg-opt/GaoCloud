@@ -1,13 +1,12 @@
 package resolver
 
 import (
-	"cement/singleflight"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/logger"
-	"vanguard/resolver/chain"
-
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/cement/singleflight"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/chain"
 )
 
 type QueryLimit struct {

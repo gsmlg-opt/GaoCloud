@@ -5,10 +5,10 @@ import (
 	"sync"
 	"time"
 
-	"cement/set"
-	"cement/workerpool"
-	"g53"
-	"vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/cement/set"
+	"github.com/gsmlg-opt/GaoCloud/cement/workerpool"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 const probeRoutineCount = 10

@@ -1,11 +1,10 @@
 package k8s
 
 import (
-	"zke/pkg/templates"
-
-	"gok8s/client"
-	"gok8s/client/config"
-	"gok8s/helper"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/config"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/helper"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/templates"
 )
 
 func DoCreateFromTemplate(cli client.Client, template string, templateConfig interface{}) error {

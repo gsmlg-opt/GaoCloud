@@ -1,13 +1,13 @@
 package forwarder
 
 import (
-	"g53"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/logger"
-	"vanguard/resolver/chain"
-	"vanguard/resolver/querysource"
-	"vanguard/util"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/chain"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/querysource"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/util"
 )
 
 type Forwarder struct {

@@ -4,16 +4,15 @@ import (
 	"context"
 	"fmt"
 
-	"zke/core"
-	"zke/core/pki"
-	"zke/pkg/docker"
-	"zke/pkg/hosts"
-	"zke/pkg/log"
-	"zke/types"
-
+	"github.com/gsmlg-opt/GaoCloud/cement/errgroup"
+	cementlog "github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/core"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/docker"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 	"github.com/urfave/cli"
-	"cement/errgroup"
-	cementlog "cement/log"
 )
 
 func LoadImageCommand() cli.Command {

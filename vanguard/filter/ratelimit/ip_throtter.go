@@ -1,12 +1,12 @@
 package ratelimit
 
 import (
-	"cement/netradix"
+	"github.com/gsmlg-opt/GaoCloud/cement/netradix"
 	"net"
 	"sync"
 
-	"vanguard/config"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 const maxIPAccessRecordCount = 5000

@@ -3,8 +3,8 @@ package exec
 import (
 	"sync"
 
-	"gok8s/event"
-	"gok8s/handler"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/event"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/handler"
 	corev1 "k8s.io/api/core/v1"
 )
 
