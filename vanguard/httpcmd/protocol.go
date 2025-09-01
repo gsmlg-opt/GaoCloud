@@ -9,7 +9,7 @@ import (
 	"net/url"
 	"strconv"
 
-	"cement/serializer"
+	"github.com/gsmlg-opt/GaoCloud/cement/serializer"
 )
 
 type EndPoint struct {

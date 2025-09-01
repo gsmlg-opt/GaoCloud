@@ -1,11 +1,11 @@
 package filter
 
 import (
-	"vanguard/config"
-	"vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 
-	"vanguard/filter/ratelimit"
-	"vanguard/filter/srvfailedprotector"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/filter/ratelimit"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/filter/srvfailedprotector"
 )
 
 type PreFilter interface {

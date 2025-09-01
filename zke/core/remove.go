@@ -3,14 +3,13 @@ package core
 import (
 	"context"
 
-	"zke/core/pki"
-	"zke/core/services"
-	"zke/pkg/hosts"
-	"zke/pkg/k8s"
-	"zke/pkg/log"
-	"zke/types"
-
-	"cement/errgroup"
+	"github.com/gsmlg-opt/GaoCloud/cement/errgroup"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/services"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/k8s"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 )
 
 func (c *Cluster) ClusterRemove(ctx context.Context) error {

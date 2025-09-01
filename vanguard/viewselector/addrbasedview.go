@@ -3,10 +3,10 @@ package viewselector
 import (
 	"sync"
 
-	"vanguard/acl"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/acl"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type ViewAcls struct {

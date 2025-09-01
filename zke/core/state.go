@@ -9,12 +9,12 @@ import (
 	"path/filepath"
 	"time"
 
-	"zke/core/pki"
-	"zke/pkg/hosts"
-	"zke/pkg/k8s"
-	"zke/pkg/log"
-	"zke/pkg/util"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/k8s"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 
 	"k8s.io/client-go/kubernetes"
 )

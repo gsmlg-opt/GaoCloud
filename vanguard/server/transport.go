@@ -4,10 +4,10 @@ import (
 	"net"
 	"sync/atomic"
 
-	g53util "g53/util"
-	"vanguard/config"
-	"vanguard/logger"
-	"vanguard/util"
+	g53util "github.com/gsmlg-opt/GaoCloud/g53/util"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/util"
 )
 
 const (

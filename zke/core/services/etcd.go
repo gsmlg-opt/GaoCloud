@@ -8,18 +8,18 @@ import (
 	"strings"
 	"time"
 
-	"zke/core/pki"
-	"zke/core/pki/cert"
-	"zke/pkg/docker"
-	"zke/pkg/hosts"
-	"zke/pkg/log"
-	"zke/pkg/util"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/cement/errgroup"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki/cert"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/docker"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 
 	etcdclient "github.com/coreos/etcd/client"
 	"github.com/docker/docker/api/types/container"
 	"github.com/pkg/errors"
-	"cement/errgroup"
 )
 
 const (

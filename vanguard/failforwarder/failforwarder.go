@@ -4,12 +4,12 @@ import (
 	"sync"
 	"time"
 
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/httpcmd"
-	"vanguard/logger"
-	"vanguard/resolver/querysource"
-	"vanguard/util"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/querysource"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/util"
 )
 
 var (

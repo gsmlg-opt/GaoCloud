@@ -6,10 +6,10 @@ import (
 	"sort"
 	"sync"
 
-	"cement/netradix"
-	"g53"
-	"vanguard/config"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/cement/netradix"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 const (

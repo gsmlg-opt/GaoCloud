@@ -10,8 +10,8 @@ import (
 	"net/http"
 	"time"
 
-	"zke/pkg/hosts"
-	"zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
 
 	etcdclient "github.com/coreos/etcd/client"
 )

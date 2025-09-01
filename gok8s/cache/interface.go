@@ -5,7 +5,7 @@ import (
 	"k8s.io/apimachinery/pkg/runtime/schema"
 	toolscache "k8s.io/client-go/tools/cache"
 
-	"gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
 )
 
 // IndexerFunc knows how to take an object and turn it into a series

@@ -7,9 +7,8 @@ import (
 	"strconv"
 	"sync"
 
-	"pkg/types"
-
-	"kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 type StorageDriver interface {

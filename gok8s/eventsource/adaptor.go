@@ -6,7 +6,7 @@ import (
 	"k8s.io/apimachinery/pkg/runtime"
 	"k8s.io/client-go/tools/cache"
 
-	"gok8s/event"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/event"
 )
 
 var _ cache.ResourceEventHandler = &HandlerAdaptor{}

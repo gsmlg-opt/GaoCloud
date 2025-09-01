@@ -6,9 +6,9 @@ import (
 	"strconv"
 	"time"
 
-	"zke/pkg/k8s"
-	"zke/pkg/log"
-	"zke/pkg/templates"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/k8s"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/templates"
 )
 
 const (

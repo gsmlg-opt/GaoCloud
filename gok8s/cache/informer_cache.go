@@ -11,9 +11,9 @@ import (
 	"k8s.io/apimachinery/pkg/runtime/schema"
 	"k8s.io/client-go/tools/cache"
 
-	"gok8s/cache/internal"
-	"gok8s/client"
-	"gok8s/client/apiutil"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache/internal"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/apiutil"
 )
 
 var (

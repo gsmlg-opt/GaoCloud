@@ -1,8 +1,8 @@
 package forwarder
 
 import (
-	"cement/domaintree"
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 )
 
 type ZoneMatchType int

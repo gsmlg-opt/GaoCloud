@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"time"
 
-	"gok8s/client/config"
-	"gok8s/exec"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/config"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/exec"
 )
 
 func main() {

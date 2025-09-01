@@ -3,8 +3,8 @@ package cmd
 import (
 	"fmt"
 
-	"zke/core"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/core"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 )
 
 func validateConfigVersion(zkeConfig *types.ZKEConfig) error {

@@ -3,7 +3,7 @@ package httpcmd
 import (
 	"time"
 
-	"cement/rest"
+	"github.com/gsmlg-opt/GaoCloud/cement/rest"
 )
 
 const DefaultTimeout = 20 * time.Second

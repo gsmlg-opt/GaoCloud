@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"strings"
 
-	"g53"
-	util "g53/util"
-	"vanguard/logger"
-	z "vanguard/resolver/auth/zone"
-	"vanguard/resolver/auth/zone/memoryzone"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	util "github.com/gsmlg-opt/GaoCloud/g53/util"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	z "github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone/memoryzone"
 )
 
 func loadZone(origin *g53.Name, content string) z.Zone {

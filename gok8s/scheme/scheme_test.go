@@ -9,7 +9,7 @@ import (
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/runtime/schema"
 
-	ut "cement/unittest"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 )
 
 func kindsAreKnown(t *testing.T, knownTypes map[schema.GroupVersionKind]reflect.Type, gv schema.GroupVersion, kinds []string) {

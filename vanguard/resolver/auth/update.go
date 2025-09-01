@@ -3,12 +3,12 @@ package auth
 import (
 	"net"
 
-	"cement/domaintree"
-	"g53"
-	"vanguard/core"
-	"vanguard/logger"
-	"vanguard/resolver/auth/zone"
-	view "vanguard/viewselector"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
+	view "github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 func (ds *AuthDataSource) HandleUpdate(ctx *core.Context) {

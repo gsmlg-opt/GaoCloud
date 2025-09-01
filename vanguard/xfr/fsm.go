@@ -1,12 +1,12 @@
 package xfr
 
 import (
-	"cement/fsm"
-	"g53"
-	"vanguard/logger"
-	"vanguard/resolver/auth/zone"
-
 	"errors"
+
+	"github.com/gsmlg-opt/GaoCloud/cement/fsm"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
 )
 
 var (

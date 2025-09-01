@@ -1,10 +1,10 @@
 package server
 
 import (
-	"vanguard/acl"
-	"vanguard/config"
-	"vanguard/httpcmd"
-	"vanguard/metrics"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/acl"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/metrics"
 )
 
 type Reconfig struct {

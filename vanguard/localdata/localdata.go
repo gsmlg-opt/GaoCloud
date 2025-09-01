@@ -3,10 +3,10 @@ package localdata
 import (
 	"sync"
 
-	"cement/domaintree"
-	"g53"
-	"vanguard/core"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type LocalData struct {

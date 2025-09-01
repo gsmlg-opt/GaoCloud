@@ -3,8 +3,8 @@ package stub
 import (
 	"strings"
 
-	"g53"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type AddStubZone struct {

@@ -2,7 +2,7 @@ package helper
 
 import (
 	"context"
-	ut "cement/unittest"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/runtime"
 	"testing"

@@ -1,9 +1,9 @@
 package localdata
 
 import (
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 
-	"vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 )
 
 type LocalPolicy interface {

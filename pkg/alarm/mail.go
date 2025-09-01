@@ -6,8 +6,8 @@ import (
 
 	"gopkg.in/gomail.v2"
 
-	"kvzoo"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 const (

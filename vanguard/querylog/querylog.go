@@ -2,14 +2,14 @@ package querylog
 
 import (
 	"bytes"
-	"cement/log"
-	l4g "cement/log/log4go"
-	"g53"
 	"strconv"
 	"sync"
 
-	"vanguard/config"
-	"vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	l4g "github.com/gsmlg-opt/GaoCloud/cement/log/log4go"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 )
 
 const queryLogFormat = "%M"

@@ -5,9 +5,9 @@ import (
 	"strings"
 	"sync"
 
-	"vanguard/config"
-	"vanguard/httpcmd"
-	"vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 const (

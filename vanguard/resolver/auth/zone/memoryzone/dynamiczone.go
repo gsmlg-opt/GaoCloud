@@ -4,10 +4,10 @@ import (
 	"net"
 	"sync"
 
-	"g53"
-	"vanguard/acl"
-	"vanguard/logger"
-	"vanguard/resolver/auth/zone"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/acl"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
 )
 
 type memoryTx struct {

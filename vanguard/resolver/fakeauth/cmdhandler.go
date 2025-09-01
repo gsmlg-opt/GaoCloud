@@ -1,8 +1,8 @@
 package fakeauth
 
 import (
-	"vanguard/httpcmd"
-	ld "vanguard/localdata"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	ld "github.com/gsmlg-opt/GaoCloud/vanguard/localdata"
 )
 
 type LocalPolicyData struct {

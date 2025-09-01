@@ -5,15 +5,14 @@ import (
 	"fmt"
 	"strings"
 
-	"zke/core/pki"
-	"zke/core/services"
-	"zke/pkg/hosts"
-	"zke/pkg/log"
-	"zke/pkg/util"
-	"zke/types"
-
+	"github.com/gsmlg-opt/GaoCloud/cement/errgroup"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/services"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 	dockertypes "github.com/docker/docker/api/types"
-	"cement/errgroup"
 )
 
 const (

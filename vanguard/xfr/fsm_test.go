@@ -1,12 +1,12 @@
 package xfr
 
 import (
-	ut "cement/unittest"
 	"testing"
 
-	"g53"
-	"vanguard/logger"
-	"vanguard/resolver/auth/zone"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
 )
 
 type dumbTx struct {

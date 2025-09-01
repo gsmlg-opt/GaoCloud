@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"zke/pkg/docker"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/docker"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 )
 
 const (

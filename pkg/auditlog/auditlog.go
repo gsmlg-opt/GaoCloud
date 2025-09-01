@@ -7,14 +7,13 @@ import (
 	"sort"
 	"time"
 
-	"gorest"
-	resterr "gorest/error"
-	"gorest/resource"
-
-	"kvzoo"
-	"pkg/auditlog/storage"
-	"pkg/db"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/gorest"
+	resterr "github.com/gsmlg-opt/GaoCloud/gorest/error"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/pkg/auditlog/storage"
+	"github.com/gsmlg-opt/GaoCloud/pkg/db"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 const (

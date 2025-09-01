@@ -6,8 +6,8 @@ import (
 	"strings"
 	"sync"
 
-	"vanguard/config"
-	"vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 type cmdService struct {

@@ -3,9 +3,9 @@ package cache
 import (
 	"fmt"
 
-	"g53"
-	"vanguard/httpcmd"
-	"vanguard/resolver/auth/zone"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
 )
 
 type CleanCache struct {

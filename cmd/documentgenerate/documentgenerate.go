@@ -12,7 +12,7 @@ import (
 	"strings"
 	"text/template"
 
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 const goTemp = `
@@ -21,9 +21,9 @@ package main
 import (
         "log"   
                         
-        "gorest/resource/schema"
-        "pkg/handler"
-        "pkg/types"
+        "github.com/gsmlg-opt/GaoCloud/gorest/resource/schema"
+        "github.com/gsmlg-opt/GaoCloud/pkg/handler"
+        "github.com/gsmlg-opt/GaoCloud/pkg/types"
 )                                       
 
 func main() {                                                                           

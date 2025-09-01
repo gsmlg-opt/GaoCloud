@@ -6,8 +6,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"cement/netradix"
-	"vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/cement/netradix"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
 )
 
 type Acl struct {

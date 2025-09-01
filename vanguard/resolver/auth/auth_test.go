@@ -4,14 +4,14 @@ import (
 	//	"fmt"
 	"testing"
 
-	"cement/domaintree"
-	ut "cement/unittest"
-	"g53"
-	"vanguard/config"
-	"vanguard/httpcmd"
-	"vanguard/logger"
-	"vanguard/resolver/auth/zone"
-	view "vanguard/viewselector"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
+	view "github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 func setupTestZone() *AuthDataSource {

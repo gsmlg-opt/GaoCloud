@@ -3,7 +3,7 @@ package aaaafilter
 import (
 	"strings"
 
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type PutAAAAFilter struct {

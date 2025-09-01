@@ -1,12 +1,12 @@
 package fakeauth
 
 import (
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/httpcmd"
-	ld "vanguard/localdata"
-	"vanguard/logger"
-	"vanguard/resolver/chain"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	ld "github.com/gsmlg-opt/GaoCloud/vanguard/localdata"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/chain"
 )
 
 type FakeAuth struct {

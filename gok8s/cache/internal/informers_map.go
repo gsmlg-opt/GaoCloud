@@ -14,7 +14,7 @@ import (
 	"k8s.io/client-go/rest"
 	"k8s.io/client-go/tools/cache"
 
-	"gok8s/client/apiutil"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/apiutil"
 )
 
 func NewInformersMap(config *rest.Config,

@@ -3,13 +3,12 @@ package monitor
 import (
 	"context"
 
-	"zke/core"
-	"zke/core/pki"
-	"zke/pkg/k8s"
-	"zke/pkg/log"
-	"zke/pkg/util"
-
-	"gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/zke/core"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/k8s"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
+	"github.com/gsmlg-opt/gok8s/client"
 )
 
 const DeployNamespace = "zcloud"

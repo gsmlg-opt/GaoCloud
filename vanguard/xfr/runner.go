@@ -3,13 +3,13 @@ package xfr
 import (
 	"sync"
 
-	"cement/domaintree"
-	"g53"
-	"g53/util"
-	"vanguard/core"
-	"vanguard/logger"
-	"vanguard/resolver/auth"
-	"vanguard/resolver/auth/zone"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/g53/util"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
 )
 
 type xfrType string

@@ -1,7 +1,7 @@
 package viewselector
 
 import (
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 var (

@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 )
 
 var errNameServerNoAddr = errors.New("name server doesn't have any addr")

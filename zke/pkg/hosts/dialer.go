@@ -7,8 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"zke/pkg/k8s"
-
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/k8s"
 	"golang.org/x/crypto/ssh"
 )
 

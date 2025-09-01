@@ -3,9 +3,9 @@ package logger
 import (
 	"strings"
 
-	"cement/log"
-	"cement/slice"
-	"vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
 )
 
 var globalLogger log.Logger

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
 
 	"k8s.io/api/core/v1"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"

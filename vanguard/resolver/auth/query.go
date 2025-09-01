@@ -1,10 +1,10 @@
 package auth
 
 import (
-	"cement/domaintree"
-	"g53"
-	"vanguard/logger"
-	"vanguard/resolver/auth/zone"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
 )
 
 type Query struct {

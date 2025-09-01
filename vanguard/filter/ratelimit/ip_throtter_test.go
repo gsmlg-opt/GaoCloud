@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	ut "cement/unittest"
-	"vanguard/config"
-	"vanguard/logger"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 func TestIPFilter(t *testing.T) {

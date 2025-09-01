@@ -1,12 +1,12 @@
 package cache
 
 import (
-	"g53"
-	"vanguard/config"
-	"vanguard/core"
-	"vanguard/httpcmd"
-	"vanguard/metrics"
-	view "vanguard/viewselector"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/metrics"
+	view "github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 type Cache struct {

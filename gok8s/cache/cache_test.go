@@ -11,9 +11,9 @@ import (
 	"k8s.io/apimachinery/pkg/runtime"
 	kcache "k8s.io/client-go/tools/cache"
 
-	ut "cement/unittest"
-	"gok8s/client"
-	"gok8s/testenv"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/testenv"
 )
 
 func newPod(name, ns string, labels map[string]string, restartPolicy corev1.RestartPolicy) *corev1.Pod {

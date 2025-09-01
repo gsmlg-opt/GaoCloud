@@ -5,7 +5,7 @@ import (
 	"os"
 	"strings"
 
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 
 	"github.com/coreos/go-semver/semver"
 )

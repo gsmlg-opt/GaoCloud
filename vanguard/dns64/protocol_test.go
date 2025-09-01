@@ -3,8 +3,9 @@ package dns64
 import (
 	"testing"
 
-	ut "cement/unittest"
 	"net"
+
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 )
 
 func TestConvertV4ToV6(t *testing.T) {

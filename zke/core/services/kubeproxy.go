@@ -3,9 +3,9 @@ package services
 import (
 	"context"
 
-	"zke/pkg/docker"
-	"zke/pkg/hosts"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/docker"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 )
 
 func runKubeproxy(ctx context.Context, host *hosts.Host, prsMap map[string]types.PrivateRegistry, kubeProxyProcess types.Process, alpineImage string) error {

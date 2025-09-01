@@ -9,10 +9,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	"cement/log"
-	"cement/slice"
-	"kvzoo"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 const (

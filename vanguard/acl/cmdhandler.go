@@ -3,8 +3,8 @@ package acl
 import (
 	"strings"
 
-	"cement/slice"
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type AddAcl struct {

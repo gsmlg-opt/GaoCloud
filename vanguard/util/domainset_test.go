@@ -1,10 +1,10 @@
 package util
 
 import (
-	ut "cement/unittest"
-	"g53"
-
 	"testing"
+
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 )
 
 func TestDomainSet(t *testing.T) {

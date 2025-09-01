@@ -3,8 +3,8 @@ package viewselector
 import (
 	//"g53"
 
-	"cement/domaintree"
-	"vanguard/core"
+	"github.com/gsmlg-opt/GaoCloud/cement/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 )
 
 type ZoneBaseView struct {

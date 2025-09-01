@@ -3,7 +3,7 @@ package k8s
 import (
 	"testing"
 
-	ut "cement/unittest"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 )
 
 func TestReverseName(t *testing.T) {

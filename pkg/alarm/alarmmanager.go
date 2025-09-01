@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"sync"
 
-	"cement/log"
-	resterr "gorest/error"
-	"gorest/resource"
-	eb "pkg/eventbus"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	resterr "github.com/gsmlg-opt/GaoCloud/gorest/error"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	eb "github.com/gsmlg-opt/GaoCloud/pkg/eventbus"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 var alarmManager *AlarmManager

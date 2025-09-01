@@ -5,11 +5,11 @@ import (
 	"fmt"
 	"strings"
 
-	"zke/core/services"
-	"zke/pkg/docker"
-	"zke/pkg/hosts"
-	"zke/pkg/log"
-	"zke/pkg/util"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/services"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/docker"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
 )
 
 const (

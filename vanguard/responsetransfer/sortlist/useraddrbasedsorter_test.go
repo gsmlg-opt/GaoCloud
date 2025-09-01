@@ -3,10 +3,11 @@ package sortlist
 import (
 	"net"
 
-	"cement/netradix"
-	ut "cement/unittest"
-	"g53"
 	"testing"
+
+	"github.com/gsmlg-opt/GaoCloud/cement/netradix"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 )
 
 func createRRset(ips []string, typ g53.RRType) *g53.RRset {

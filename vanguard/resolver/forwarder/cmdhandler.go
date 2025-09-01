@@ -3,7 +3,7 @@ package forwarder
 import (
 	"strings"
 
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type ForwardZoneParam struct {

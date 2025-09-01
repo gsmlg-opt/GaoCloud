@@ -1,7 +1,7 @@
 package predicate
 
 import (
-	"gok8s/event"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/event"
 )
 
 type funcs struct {

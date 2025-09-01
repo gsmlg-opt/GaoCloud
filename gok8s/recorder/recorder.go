@@ -27,7 +27,7 @@ import (
 	"k8s.io/client-go/rest"
 	"k8s.io/client-go/tools/record"
 
-	"cement/log"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
 )
 
 func GetEventRecorderForComponent(config *rest.Config, scheme *runtime.Scheme, component string) (record.EventRecorder, error) {

@@ -5,17 +5,16 @@ import (
 	"fmt"
 	"strings"
 
-	"zke/core"
-	"zke/core/pki"
-	"zke/network/calico"
-	"zke/network/coredns"
-	"zke/network/flannel"
-	"zke/network/ingress"
-	"zke/pkg/k8s"
-	"zke/pkg/log"
-	"zke/pkg/util"
-
-	"gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/zke/core"
+	"github.com/gsmlg-opt/GaoCloud/zke/core/pki"
+	"github.com/gsmlg-opt/GaoCloud/zke/network/calico"
+	"github.com/gsmlg-opt/GaoCloud/zke/network/coredns"
+	"github.com/gsmlg-opt/GaoCloud/zke/network/flannel"
+	"github.com/gsmlg-opt/GaoCloud/zke/network/ingress"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/k8s"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
 )
 
 const (

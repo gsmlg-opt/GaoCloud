@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 )
 
 var (

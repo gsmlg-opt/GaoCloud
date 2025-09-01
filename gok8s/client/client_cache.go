@@ -13,7 +13,7 @@ import (
 	"k8s.io/apimachinery/pkg/runtime/serializer"
 	"k8s.io/client-go/rest"
 
-	"gok8s/client/apiutil"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/apiutil"
 )
 
 type clientCache struct {

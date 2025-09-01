@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	ut "cement/unittest"
-	"g53"
-	"vanguard/testutil"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/testutil"
 )
 
 func doParallelForward(fwder SafeFwder, name string, count int) uint32 {

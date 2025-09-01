@@ -1,7 +1,7 @@
 package config
 
 import (
-	"cement/configure"
+	"github.com/gsmlg-opt/GaoCloud/cement/configure"
 )
 
 type ConfigureOwner interface {

@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
 )
 
 var (

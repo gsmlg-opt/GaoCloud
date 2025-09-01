@@ -3,7 +3,7 @@ package helper
 import (
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 
-	"cement/slice"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
 )
 
 func AddFinalizer(obj metav1.Object, finalizer string) {

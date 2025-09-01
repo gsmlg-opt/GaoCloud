@@ -1,7 +1,7 @@
 package cicd
 
 import (
-	"zke/core"
+	"github.com/gsmlg-opt/GaoCloud/zke/core"
 )
 
 const deployNamespace = "zcloud"

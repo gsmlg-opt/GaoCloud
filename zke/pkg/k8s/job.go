@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
 
 	"k8s.io/api/batch/v1"
 	corev1 "k8s.io/api/core/v1"

@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"path"
 
-	"zke/pkg/docker"
-	"zke/pkg/hosts"
-	"zke/pkg/log"
-	"zke/types"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/docker"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/types"
 
 	"github.com/docker/docker/api/types/container"
 )

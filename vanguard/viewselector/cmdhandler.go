@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
 )
 
 type UpdateView struct {

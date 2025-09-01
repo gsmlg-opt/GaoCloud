@@ -3,9 +3,9 @@ package localdata
 import (
 	"testing"
 
-	ut "cement/unittest"
-	"g53"
-	"vanguard/core"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/core"
 )
 
 func buildClient(view, name string, typ g53.RRType) *core.Client {

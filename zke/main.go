@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"os"
 
-	"zke/cmd"
-	"zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/cmd"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
 
+	cementlog "github.com/gsmlg-opt/GaoCloud/cement/log"
 	"github.com/urfave/cli"
-	cementlog "cement/log"
 )
 
 var VERSION = "v1.0.0"

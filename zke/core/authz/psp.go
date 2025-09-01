@@ -3,8 +3,8 @@ package authz
 import (
 	"context"
 
-	"zke/pkg/k8s"
-	"zke/pkg/log"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/k8s"
+	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
 	"k8s.io/client-go/kubernetes"
 )
 

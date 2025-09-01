@@ -5,10 +5,10 @@ import (
 	"sort"
 	"testing"
 
-	ut "cement/unittest"
-	"g53"
-	"vanguard/logger"
-	zn "vanguard/resolver/auth/zone"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
+	zn "github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth/zone"
 )
 
 var dynamicZoneData []string = []string{

@@ -3,7 +3,7 @@ package forwarder
 import (
 	"time"
 
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 )
 
 type SafeFwder interface {

@@ -4,8 +4,8 @@ import (
 	"sync"
 	"time"
 
-	"g53"
-	"vanguard/util"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/util"
 )
 
 type RecursorCtx struct {

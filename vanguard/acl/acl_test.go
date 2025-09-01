@@ -5,10 +5,10 @@ import (
 	"os"
 	"testing"
 
-	ut "cement/unittest"
-	"vanguard/config"
-	"vanguard/httpcmd"
-	"vanguard/logger"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/config"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/logger"
 )
 
 var logFile = "acl.log"
