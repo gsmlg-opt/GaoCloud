@@ -26,7 +26,7 @@ var (
 )
 
 var (
-	executorLanchedPodMark = "zcloud-executor"
+	executorLanchedPodMark = "gaocloud-executor"
 )
 
 type ResizeableStream interface {

@@ -1,8 +1,8 @@
 package resource
 
 import (
-	"cement/uuid"
-	"gorest/error"
+	"github.com/gsmlg-opt/GaoCloud/cement/uuid"
+	"github.com/gsmlg-opt/GaoCloud/gorest/error"
 )
 
 type dumbResource struct {

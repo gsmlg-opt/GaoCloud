@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	ut "cement/unittest"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 )
 
 func TestSliceDifference(t *testing.T) {

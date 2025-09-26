@@ -8,10 +8,10 @@ import (
 	"github.com/gsmlg-opt/GaoCloud/zke/pkg/k8s"
 	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
 	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
-	"github.com/gsmlg-opt/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
 )
 
-const DeployNamespace = "zcloud"
+const DeployNamespace = "gaocloud"
 
 func DeployMonitoring(ctx context.Context, c *core.Cluster) error {
 	select {

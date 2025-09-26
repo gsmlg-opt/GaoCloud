@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"cement/log"
-	"kvzoo"
-	pb "kvzoo/proto"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	pb "github.com/gsmlg-opt/GaoCloud/kvzoo/proto"
 )
 
 type Proxy struct {

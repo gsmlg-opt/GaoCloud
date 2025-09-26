@@ -4,8 +4,8 @@ import (
 	"errors"
 	"sync"
 
-	"g53"
-	dt "g53/domaintree"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	dt "github.com/gsmlg-opt/GaoCloud/g53/domaintree"
 )
 
 type SearchResult int

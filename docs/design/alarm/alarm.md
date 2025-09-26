@@ -7,7 +7,7 @@
 - 事件
 	* kubernetes的Warning级别的event事件（暂时取消）
 	* kubernetes集群里由cluster-agent发出reason为“core component abnormal”的event事件
-	* singlecloud上集群/应用的操作导致的异步异常事件
+	* gaocloud上集群/应用的操作导致的异步异常事件
 - 资源
 	* 管理员设置的集群资源预警指标
 
@@ -28,7 +28,7 @@
 ```
 const (
         EventType  AlarmType = "Event"
-        ZcloudType AlarmType = "Alarm"
+        GaoCloudType AlarmType = "Alarm"
 )
 
 type AlarmType string
@@ -54,7 +54,7 @@ type Alarm struct {
 ```
 const (
         ThresholdConfigmapName         = "resource-threshold"
-        ThresholdConfigmapNamespace    = "zcloud"
+        ThresholdConfigmapNamespace    = "gaocloud"
 )
 ```  
 	Cluster-agent运行后会监听上面的configmap，在得到具体指标后按照60s的固定频率进行检查，如果有超过指标的检查项，则创建一个kubernetes的Warning级别event
@@ -72,10 +72,10 @@ const (
 ### 事件源
 - cluster/application等资源是异步操作，当操作时发生异常，便会alarm.New()一个事件，发布到eventbus.AlarmEvent
 
-  singlecloud运行后开始订阅eventbus.AlarmEvent，当有新消息时，则缓存到未读队列里，未读数加1，如果设置了邮箱便进行邮件报警
+  gaocloud运行后开始订阅eventbus.AlarmEvent，当有新消息时，则缓存到未读队列里，未读数加1，如果设置了邮箱便进行邮件报警
 - 集群创建后开始监听kubernetes的event，当有create事件时，检查
   
-  event.LastTimestamp 时间大于singlecloud的启动时间，且event.Reason为Cluster-agent创建event的reason为 "resource shortage"和"core component abnormal"
+  event.LastTimestamp 时间大于gaocloud的启动时间，且event.Reason为Cluster-agent创建event的reason为 "resource shortage"和"core component abnormal"
   
   如果都满足，则存到数据库中(最多存储1000条)，如果设置了邮箱便进行邮件报警
 

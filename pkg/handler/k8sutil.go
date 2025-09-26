@@ -12,9 +12,9 @@ import (
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/runtime"
 
-	"cement/set"
-	"gok8s/client"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/cement/set"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 func createServiceAccount(cli client.Client, name, namespace string) error {

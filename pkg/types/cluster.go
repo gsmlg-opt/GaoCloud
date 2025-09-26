@@ -3,9 +3,9 @@ package types
 import (
 	"strings"
 
-	"gok8s/cache"
-	"gok8s/client"
-	"gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
 	"k8s.io/client-go/rest"
 )
 

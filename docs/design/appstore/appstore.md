@@ -14,7 +14,7 @@
 		ls  vanguard/v0.1.0/
 		Chart.yaml  config  templates  values.yaml
 
-* Chart.yaml文件中包含chart的基本信息，如app的版本，chart名字和版本，chart的关键字keywords，如果keywords中包含zcloud-system，表示该chart被zcloud认定为系统chart
+* Chart.yaml文件中包含chart的基本信息，如app的版本，chart名字和版本，chart的关键字keywords，如果keywords中包含gaocloud-system，表示该chart被GaoCloud认定为系统chart
 * 其中config文件下的config.json文件是提供给web server，说明这个chart可以配置的参数有哪些，格式如下：
 
 		{ 
@@ -145,12 +145,12 @@
   * list
      * 获取所有application crd资源，如果是系统application，则跳过
      * 遍历application.status.appResources, 如果exists为true，则根据该资源的namespace、type、name生成link
-     * 如果application有删除时间，则设置singlecloud的application.status为delete
+     * 如果application有删除时间，则设置gaocloud的application.status为delete
      
   * get
     * 获取application crd资源，如果是系统application纪录则返回空且log无权限错误
     * 遍历application.status.appResources, 如果exists为true，则根据该资源的namespace、type、name生成link
-    * 如果application crd资源有删除时间，则设置singlecloud的application.status为delete
+    * 如果application crd资源有删除时间，则设置gaocloud的application.status为delete
         
 ## 未来工作
 * 支持资源排序创建

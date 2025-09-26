@@ -2,7 +2,7 @@
 
 // Package v1beta1 contains API Schema definitions for the app v1beta1 API group
 // +k8s:deepcopy-gen=package,register
-// +groupName=app.zcloud.cn
+// +groupName=app.gaocloud.dev
 package v1beta1
 
 import (
@@ -13,7 +13,7 @@ import (
 
 var (
 	// SchemeGroupVersion is group version used to register these objects
-	SchemeGroupVersion = schema.GroupVersion{Group: "app.zcloud.cn", Version: "v1beta1"}
+	SchemeGroupVersion = schema.GroupVersion{Group: "app.gaocloud.dev", Version: "v1beta1"}
 
 	// SchemeBuilder is used to add go types to the GroupVersionKind scheme
 	SchemeBuilder = &scheme.Builder{GroupVersion: SchemeGroupVersion}

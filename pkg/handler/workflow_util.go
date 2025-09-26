@@ -8,11 +8,11 @@ import (
 	"net/url"
 	"strings"
 
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 
 	tektonv1 "github.com/tektoncd/pipeline/pkg/apis/pipeline/v1alpha1"
-	"cement/randomdata"
-	"gok8s/client"
+	"github.com/gsmlg-opt/GaoCloud/cement/randomdata"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
 	corev1 "k8s.io/api/core/v1"
 	rbacv1 "k8s.io/api/rbac/v1"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"

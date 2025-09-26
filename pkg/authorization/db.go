@@ -3,8 +3,8 @@ package authorization
 import (
 	"encoding/json"
 
-	"kvzoo"
-	"pkg/db"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/pkg/db"
 )
 
 var (

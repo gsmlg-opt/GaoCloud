@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"sync"
 
-	"cement/uuid"
+	"github.com/gsmlg-opt/GaoCloud/cement/uuid"
 )
 
 type SessionMgr struct {

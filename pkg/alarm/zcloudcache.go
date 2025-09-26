@@ -1,8 +1,8 @@
 package alarm
 
 import (
-	eb "pkg/eventbus"
-	"pkg/types"
+	eb "github.com/gsmlg-opt/GaoCloud/pkg/eventbus"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 func subscribeAlarmEvent(cache *AlarmCache, stop chan struct{}) {

@@ -10,15 +10,15 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/golang/protobuf/ptypes/duration"
 	"github.com/gorilla/websocket"
+	"google.golang.org/protobuf/types/known/durationpb"
 
-	"cement/log"
-	"cement/slice"
-	sm "servicemesh"
-	pb "servicemesh/public"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
+	sm "github.com/gsmlg-opt/GaoCloud/servicemesh"
+	pb "github.com/gsmlg-opt/GaoCloud/servicemesh/public"
 
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 const (
@@ -302,10 +302,10 @@ func pbRespInitToScRespInit(pbEvent *pb.TapEvent) types.HttpResponseInit {
 	}
 }
 
-func pbDurationToScDuration(pbDuration *duration.Duration) types.Duration {
+func pbDurationToScDuration(pbDuration *durationpb.Duration) types.Duration {
 	return types.Duration{
-		Seconds: int(pbDuration.GetSeconds()),
-		Nanos:   int(pbDuration.GetNanos()),
+		Seconds: int(pbDuration.Seconds),
+		Nanos:   int(pbDuration.Nanos),
 	}
 }
 

@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"g53/util"
+	"github.com/gsmlg-opt/GaoCloud/g53/util"
 )
 
 const (

@@ -3,8 +3,8 @@ package config
 import (
 	"errors"
 
-	"cement/configure"
-	"cement/log"
+	"github.com/gsmlg-opt/GaoCloud/cement/configure"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
 )
 
 type DBRole string

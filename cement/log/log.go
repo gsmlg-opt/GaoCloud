@@ -1,7 +1,7 @@
 package log
 
 import (
-	l4g "cement/log/log4go"
+	l4g "github.com/gsmlg-opt/GaoCloud/cement/log/log4go"
 )
 
 type Logger interface {

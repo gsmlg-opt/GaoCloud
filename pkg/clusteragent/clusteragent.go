@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	"goproxy"
+	"github.com/gsmlg-opt/GaoCloud/goproxy"
 )
 
 const (

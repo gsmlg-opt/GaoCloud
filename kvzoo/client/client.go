@@ -3,7 +3,7 @@ package client
 import (
 	"time"
 
-	pb "kvzoo/proto"
+	pb "github.com/gsmlg-opt/GaoCloud/kvzoo/proto"
 	"google.golang.org/grpc"
 )
 

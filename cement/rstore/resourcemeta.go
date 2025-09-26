@@ -6,8 +6,8 @@ import (
 	"reflect"
 	"strings"
 
-	"cement/reflector"
-	"cement/stringtool"
+	"github.com/gsmlg-opt/GaoCloud/cement/reflector"
+	"github.com/gsmlg-opt/GaoCloud/cement/stringtool"
 )
 
 type Datatype int

@@ -5,7 +5,7 @@ import (
 	"net/url"
 	"strings"
 
-	"gorest/error"
+	"github.com/gsmlg-opt/GaoCloud/gorest/error"
 )
 
 const (

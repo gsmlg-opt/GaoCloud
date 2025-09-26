@@ -9,13 +9,13 @@ import (
 
 	apierrors "k8s.io/apimachinery/pkg/api/errors"
 
-	appv1beta1 "application-operator/pkg/apis/app/v1beta1"
-	"gok8s/client"
-	resterr "gorest/error"
-	restresource "gorest/resource"
-	"pkg/charts"
-	"pkg/types"
-	"pkg/zke"
+	appv1beta1 "github.com/gsmlg-opt/GaoCloud/application-operator/pkg/apis/app/v1beta1"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	resterr "github.com/gsmlg-opt/GaoCloud/gorest/error"
+	restresource "github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/pkg/charts"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/pkg/zke"
 )
 
 const (

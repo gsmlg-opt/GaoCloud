@@ -7,9 +7,9 @@ import (
 	"strconv"
 	"strings"
 
-	"cement/reflector"
-	"cement/stringtool"
-	"cement/uuid"
+	"github.com/gsmlg-opt/GaoCloud/cement/reflector"
+	"github.com/gsmlg-opt/GaoCloud/cement/stringtool"
+	"github.com/gsmlg-opt/GaoCloud/cement/uuid"
 )
 
 func resourceTableName(typ ResourceType) string {

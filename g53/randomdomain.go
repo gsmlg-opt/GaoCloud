@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"math/rand"
 
-	"cement/randomdata"
+	"github.com/gsmlg-opt/GaoCloud/cement/randomdata"
 )
 
 const letterBytes = "abcdefghijklmnopqrstuvwxyz0123456789-"

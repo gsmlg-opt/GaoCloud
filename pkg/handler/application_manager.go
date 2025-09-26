@@ -16,15 +16,15 @@ import (
 	"helm.sh/helm/pkg/chartutil"
 	"helm.sh/helm/pkg/engine"
 
-	appv1beta1 "application-operator/pkg/apis/app/v1beta1"
-	"cement/slice"
-	"gok8s/client"
-	resterror "gorest/error"
-	"gorest/resource"
-	restutil "gorest/util"
-	"pkg/charts"
-	"pkg/types"
-	"pkg/zke"
+	appv1beta1 "github.com/gsmlg-opt/GaoCloud/application-operator/pkg/apis/app/v1beta1"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	resterror "github.com/gsmlg-opt/GaoCloud/gorest/error"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	restutil "github.com/gsmlg-opt/GaoCloud/gorest/util"
+	"github.com/gsmlg-opt/GaoCloud/pkg/charts"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/pkg/zke"
 )
 
 var (

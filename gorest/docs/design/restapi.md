@@ -135,24 +135,24 @@ func (m *ClusterManager) Action(ctx *restresource.Context) (interface{}, *rester
 		｝
 		
 * URL生成
-  * 资源URL GroupPrefix、APIVersion和资源父子关系组成, 目前支持的GroupPrefix只有/apis， APIVersion包含group和version两个字段，group目前只支持zcloud.cn，version为v1
-  * 如果资源是顶级资源，没有父资源，如cluster，自动生成URL为 /apis/zcloud.cn/v1/clusters
-  * 如果资源只有一个父资源，如namespace父资源为cluster，那么自动生成URL为 /apis/zcloud.cn/v1/clusters/cluster_id/namespaces
+  * 资源URL GroupPrefix、APIVersion和资源父子关系组成, 目前支持的GroupPrefix只有/apis， APIVersion包含group和version两个字段，group目前只支持gaocloud.dev，version为v1
+  * 如果资源是顶级资源，没有父资源，如cluster，自动生成URL为 /apis/gaocloud.dev/v1/clusters
+  * 如果资源只有一个父资源，如namespace父资源为cluster，那么自动生成URL为 /apis/gaocloud.dev/v1/clusters/cluster_id/namespaces
   * 如果资源有多个父资源，那么会自动生成多个URL， 如pod父资源有deployment、daemonset、statefulset，自动生成的URL为：
-    /apis/zcloud.cn/v1/clusters/cluster_id/namespaces/namespace_id/deployments/deployment_id/pods
-    /apis/zcloud.cn/v1/clusters/cluster_id/namespaces/namespace_id/daemonsets/daemonset_id/pods
-    /apis/zcloud.cn/v1/clusters/cluster_id/namespaces/namespace_id/statefulsets/statefulset_id/pods
+    /apis/gaocloud.dev/v1/clusters/cluster_id/namespaces/namespace_id/deployments/deployment_id/pods
+    /apis/gaocloud.dev/v1/clusters/cluster_id/namespaces/namespace_id/daemonsets/daemonset_id/pods
+    /apis/gaocloud.dev/v1/clusters/cluster_id/namespaces/namespace_id/statefulsets/statefulset_id/pods
   
 * Links
   * 资源注册schema到api server，操作资源时response会有Links字段返回，方便client快捷使用，如statefulset的id为sts123的资源Links如下
 
 		{
 			"links": {
-        		"collection": "http://127.0.0.1:1234/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets",
-        		"pods": "http://127.0.0.1:1234/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets/sts123/pods",
-        		"remove": "http://127.0.0.1:1234/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets/sts123",
-        		"self": "http://127.0.0.1:1234/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets/sts123",
-        		"update": "http://127.0.0.1:1234/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets/sts123"
+			"collection": "http://127.0.0.1:1234/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets",
+			"pods": "http://127.0.0.1:1234/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets/sts123/pods",
+			"remove": "http://127.0.0.1:1234/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets/sts123",
+			"self": "http://127.0.0.1:1234/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets/sts123",
+			"update": "http://127.0.0.1:1234/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets/sts123"
     		}
     	} 
    

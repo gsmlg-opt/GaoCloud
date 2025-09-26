@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"text/template"
 
-	"cement/reflector"
+	"github.com/gsmlg-opt/GaoCloud/cement/reflector"
 )
 
 type RStore struct {

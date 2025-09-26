@@ -11,7 +11,7 @@ pipeline {
         sh 'cd ui && make build-image'
       }
     }
-    stage('make zcloud') {
+    stage('make gaocloud') {
       steps {
         sh 'make docker'
       }

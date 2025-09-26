@@ -1,6 +1,6 @@
 # 服务网格
 ## 概要
-singlecloud集成linkerd资源调用接口，通过cluster agent从linkerd public api获取资源流量统计信息stat，以及出（outbound）和入（inbound）流量信息，通过linkerd tap api获取实时流量信息
+gaocloud集成linkerd资源调用接口，通过cluster agent从linkerd public api获取资源流量统计信息stat，以及出（outbound）和入（inbound）流量信息，通过linkerd tap api获取实时流量信息
 
 ## 架构
 ![""](svcmesh.jpg)
@@ -26,7 +26,7 @@ singlecloud集成linkerd资源调用接口，通过cluster agent从linkerd publi
   * cluster agent 初始化 
     * cluster agent启动后，获取所有被linkerd injected的pods，根据不同namespace，保存其pods和workload对应关系
     * cluster agent也会监控 namesapce、workload、pod，根据变化更新保存的pods和workload对应关系
-  * 当singlecloud收到list svcmeshworkload的命令，通过proxy向cluster agent获取所有svcmeshworkload信息
+  * 当gaocloud收到list svcmeshworkload的命令，通过proxy向cluster agent获取所有svcmeshworkload信息
     * 检查内存中namespace下是否有pods和workload对应关系，没有则直接返回
     * 获取namespace下所有pods的edges信息，edge信息是记录有流量的一对pods，即源pod和目的pod信息
     * 根据pods的edges信息，以及pods与workload对应关系，使用图算法计算出有流量关系的所有workload的图，然后获取图中所有workload的流量统计信息stat
@@ -35,14 +35,14 @@ singlecloud集成linkerd资源调用接口，通过cluster agent从linkerd publi
       * daemonset前缀： dms-
       * statefulset前缀： sts-
     * svcmeshworkload的group id，为图中所有svcmeshworkload名字的hash值
-    * cluster agent将获取到的信息返回给singlecloud，由singlecloud将结果返回给请求端
-  * singlecloud收到get svcmeshworkload的命令，通过proxy向cluster agent获取svcmeshworkload信息 
+    * cluster agent将获取到的信息返回给gaocloud，由gaocloud将结果返回给请求端
+  * gaocloud收到get svcmeshworkload的命令，通过proxy向cluster agent获取svcmeshworkload信息
     * 根据workload id可以获取到workload的类型和名字，如果id中不包含workload有效前缀则报错
     * 查看内存中namespace是否存在
     * 检查namespace下workload是否存在workload与pods的对应关系，没有则workload不存在
     * 获取workload的流量统计信息stat、inbound、outbound以及workload所有pod的流量统计信息，inbound和outbound分别包含各自资源的link
     * pod的流量统计信息和link信息保存在svcmeshpod的stat中，svcmeshpod的id为pod名字
-    * cluster agent将获取到的信息返回给singlecloud，由singlecloud将结果返回给请求端
+    * cluster agent将获取到的信息返回给gaocloud，由gaocloud将结果返回给请求端
 
 #### svcmeshpod
 * svcmeshpod为svcmeshworkload的子资源，只支持get
@@ -51,18 +51,18 @@ singlecloud集成linkerd资源调用接口，通过cluster agent从linkerd publi
   * 所有入pod的流量统计信息inbound（stat数组）
   * 所有出pod的流量统计信息outbound （stat数组）
 * 业务逻辑
-  * singlecloud收到get svcmeshpod的命令，通过proxy向cluster agent获取svcmeshpod信息 
+  * gaocloud收到get svcmeshpod的命令，通过proxy向cluster agent获取svcmeshpod信息
     * 查看内存中namespace是否存在
     * 检查namespace下workload是否存在workload与pods的对应关系，没有则workload不存在
     * 检查内存中pod是否有对应的workload，没有则pod不存在，如果有，且pod对应workload和请求的workload不一致，则报错
     * 获取pod的流量统计信息stat、inbound 以及 outbound，inbound和outbound分别包含各自资源的link
-  * cluster agent将获取到的信息返回给singlecloud，由singlecloud将结果返回给请求端
+  * cluster agent将获取到的信息返回给gaocloud，由gaocloud将结果返回给请求端
 
 ### 实时流量资源
 #### tap
 * tap为namespace下的子资源，只支持get
-* 请求端通过websocket与singlecloud通信，获取tap信息
-* singlecloud直接从linkerd的tap.linkerd.io/v1alpha1的api server获取tap信息
+* 请求端通过websocket与gaocloud通信，获取tap信息
+* gaocloud直接从linkerd的tap.linkerd.io/v1alpha1的api server获取tap信息
 * tap需要的参数通过url的filter中获取, resource_type和resource_name为必传字段，resource_type和to_resource_type只支持deployment、daemonset、statefulset、pod，method只支持POST、PUT、GET、DELETE
   * resource_type 
   * resource_name 

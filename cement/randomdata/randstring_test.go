@@ -4,8 +4,8 @@ import (
 	"sort"
 	"testing"
 
-	ut "cement/unittest"
-	"cement/set"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/cement/set"
 )
 
 func TestRandString(t *testing.T) {

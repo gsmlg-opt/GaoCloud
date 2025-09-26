@@ -7,10 +7,10 @@ import (
 	"path"
 	"reflect"
 
-	goresterr "gorest/error"
-	"gorest/resource"
-	"gorest/resource/schema/resourcedoc"
-	"gorest/resource/schema/resourcefield"
+	goresterr "github.com/gsmlg-opt/GaoCloud/gorest/error"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource/schema/resourcedoc"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource/schema/resourcefield"
 )
 
 type Schema struct {

@@ -10,13 +10,13 @@ import (
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	k8stypes "k8s.io/apimachinery/pkg/types"
 
-	"cement/set"
-	"cement/slice"
-	"gok8s/client"
-	storagev1 "immense/pkg/apis/zcloud/v1"
-	"immense/pkg/common"
-	"pkg/types"
-	"pkg/zke"
+	"github.com/gsmlg-opt/GaoCloud/cement/set"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	storagev1 "github.com/gsmlg-opt/GaoCloud/immense/pkg/apis/zcloud/v1"
+	"github.com/gsmlg-opt/GaoCloud/immense/pkg/common"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/pkg/zke"
 )
 
 const (

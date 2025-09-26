@@ -3,8 +3,8 @@ package eventbus
 import (
 	"fmt"
 
-	"cement/pubsub"
-	"gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/cement/pubsub"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
 )
 
 const EventBufLen = 1000

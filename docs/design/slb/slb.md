@@ -1,8 +1,8 @@
-# Zcloud SLB
+# GaoCloud SLB
 ## 概览
-在zcloud中引入lb controller，以支持通过外部负载均衡设备暴露k8s集群中的服务
+在GaoCloud中引入lb controller，以支持通过外部负载均衡设备暴露k8s集群中的服务
 ## 动机和目标
-负载均衡在企业用户中被广泛使用，为了兼顾k8s l4负载性能和ingress controller高可用，直接支持外部负载设备的自动化配置是最简单的解决方案，也可以更好的补充zcloud解决方案的整体性
+负载均衡在企业用户中被广泛使用，为了兼顾k8s l4负载性能和ingress controller高可用，直接支持外部负载设备的自动化配置是最简单的解决方案，也可以更好的补充GaoCloud解决方案的整体性
 
 设计目标：集成lb controller、支持lb设备的整机ha部署模式
 ## 设计

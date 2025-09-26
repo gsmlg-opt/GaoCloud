@@ -6,16 +6,15 @@ import (
 	"io/ioutil"
 	"path"
 
-	"config"
-	"pkg/charts"
-	"pkg/types"
-	"pkg/zke"
-
-	appv1beta1 "application-operator/pkg/apis/app/v1beta1"
-	"cement/x509"
-	"gok8s/client"
-	resterr "gorest/error"
-	restresource "gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/application-operator/pkg/apis/app/v1beta1"
+	"github.com/gsmlg-opt/GaoCloud/cement/x509"
+	"github.com/gsmlg-opt/GaoCloud/config"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client"
+	resterr "github.com/gsmlg-opt/GaoCloud/gorest/error"
+	restresource "github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/pkg/charts"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/pkg/zke"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"
 )
 

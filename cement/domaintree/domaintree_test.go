@@ -1,8 +1,8 @@
 package domaintree
 
 import (
-	ut "cement/unittest"
-	"g53"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 	"testing"
 )
 

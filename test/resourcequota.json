@@ -1,9 +1,9 @@
 {
-    "collectionUrl": "http://127.0.0.1:1234/apis/zcloud.cn/v1/clusters/%s/namespaces/sc-test-namespace1/resourcequotas",
-    "resourceUrl": "http://127.0.0.1:1234/apis/zcloud.cn/v1/clusters/%s/namespaces/sc-test-namespace1/resourcequotas/sc-test-resourcequota1",
+    "collectionUrl": "http://127.0.0.1:1234/apis/gaocloud.dev/v1/clusters/%s/namespaces/gc-test-namespace1/resourcequotas",
+    "resourceUrl": "http://127.0.0.1:1234/apis/gaocloud.dev/v1/clusters/%s/namespaces/gc-test-namespace1/resourcequotas/gc-test-resourcequota1",
 
     "params": {
-		"name":          "sc-test-resourcequota1",
+		"name":          "gc-test-resourcequota1",
         "limits": {
 			"requests.cpu":    "200m",
 			"requests.memory": "200Ki",

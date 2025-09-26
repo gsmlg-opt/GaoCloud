@@ -1,7 +1,7 @@
 package serializer
 
 import (
-	ut "cement/unittest"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 	"testing"
 )
 
