@@ -32,7 +32,7 @@ var (
 const (
 	AnnKeyForInjectServiceMesh = "linkerd.io/inject"
 
-	zcloudAppFinalizer = "app.zcloud.cn.v1beta1/finalizer"
+	gaocloudAppFinalizer = "app.gaocloud.dev.v1beta1/finalizer"
 	crdCheckTimes      = 30
 	crdCheckInterval   = 2 * time.Second
 
@@ -112,7 +112,7 @@ func (ac *ApplicationCache) onCreateApplication(cli client.Client, app *appv1bet
 		return eventReasonCreateCRD, err
 	}
 
-	helper.AddFinalizer(app, zcloudAppFinalizer)
+	helper.AddFinalizer(app, gaocloudAppFinalizer)
 	if err := cli.Update(context.TODO(), app); err != nil {
 		return eventReasonAddAppFinalizer, err
 	}
@@ -414,8 +414,8 @@ func (ac *ApplicationCache) onDeleteApplication(cli client.Client, app *appv1bet
 
 func (ac *ApplicationCache) deleteApplication(cli client.Client, app *appv1beta1.Application) (string, error) {
 	if len(ac.nsAndApplications[app.Namespace][app.Name]) == 0 {
-		if helper.HasFinalizer(app, zcloudAppFinalizer) {
-			helper.RemoveFinalizer(app, zcloudAppFinalizer)
+		if helper.HasFinalizer(app, gaocloudAppFinalizer) {
+			helper.RemoveFinalizer(app, gaocloudAppFinalizer)
 			if err := cli.Update(context.TODO(), app); err != nil {
 				return eventReasonDeleteAppFinalizer, err
 			}

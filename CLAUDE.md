@@ -147,16 +147,16 @@ registry:
 ## API Structure
 
 ### RESTful Endpoints
-Base URL: `/apis/zcloud.cn/v1/`
+Base URL: `/apis/gaocloud.dev/v1/`
 
 Resource endpoints follow Kubernetes-style patterns:
 - `/clusters/{cluster}/namespaces/{namespace}/{resource-type}`
 - `/clusters/{cluster}/namespaces/{namespace}/{resource-type}/{resource-name}`
 
 ### WebSocket Endpoints
-- `/apis/ws.zcloud.cn/v1/clusters/{cluster}/namespaces/{namespace}/pods/{pod}/containers/{container}/log`
-- `/apis/ws.zcloud.cn/v1/clusters/{cluster}/namespaces/{namespace}/tap`
-- `/apis/ws.zcloud.cn/v1/clusters/{cluster}/namespaces/{namespace}/workflows/{workflow}/workflowtasks/{task}/log`
+- `/apis/ws.gaocloud.dev/v1/clusters/{cluster}/namespaces/{namespace}/pods/{pod}/containers/{container}/log`
+- `/apis/ws.gaocloud.dev/v1/clusters/{cluster}/namespaces/{namespace}/tap`
+- `/apis/ws.gaocloud.dev/v1/clusters/{cluster}/namespaces/{namespace}/workflows/{workflow}/workflowtasks/{task}/log`
 
 ## Key Development Patterns
 
@@ -199,7 +199,7 @@ schemas.MustImport(&Version, types.NewResource{}, newNewResourceManager(cm))
 ### Testing WebSocket Endpoints
 ```bash
 # Use wstool for testing
-./wstool -url ws://localhost:80/apis/ws.zcloud.cn/v1/clusters/test/namespaces/default/pods/nginx/containers/nginx/log
+./wstool -url ws://localhost:80/apis/ws.gaocloud.dev/v1/clusters/test/namespaces/default/pods/nginx/containers/nginx/log
 ```
 
 ## Build and Deployment
@@ -233,8 +233,8 @@ vim gaocloud.conf
 ./gaocloud -c gaocloud.conf
 
 # Check cluster status
-curl -H "Authorization: Bearer $TOKEN" http://localhost:80/apis/zcloud.cn/v1/clusters
+curl -H "Authorization: Bearer $TOKEN" http://localhost:80/apis/gaocloud.dev/v1/clusters
 
 # Get pod logs via WebSocket
-websocat ws://localhost:80/apis/ws.zcloud.cn/v1/clusters/test/namespaces/default/pods/nginx/containers/nginx/log
+websocat ws://localhost:80/apis/ws.gaocloud.dev/v1/clusters/test/namespaces/default/pods/nginx/containers/nginx/log
 ```

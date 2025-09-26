@@ -1,9 +1,9 @@
 apiVersion: apiextensions.k8s.io/v1beta1
 kind: CustomResourceDefinition
 metadata:
-  name: applications.app.zcloud.cn
+  name: applications.app.gaocloud.dev
 spec:
-  group: app.zcloud.cn
+  group: app.gaocloud.dev
   names:
     kind: Application
     listKind: ApplicationList

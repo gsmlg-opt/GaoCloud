@@ -3,7 +3,7 @@
 新提供两个资源WorkFlow和WorkFlowTask，提供支持基础`构建-部署`的CICD功能
 
 ## 动机和目标
-实际使用中k8s基本都会结合CICD系统来进行使用，所以singlecloud需要能够提供基本的`构建-部署`CICD流程支持，以提高使用友好性。
+实际使用中k8s基本都会结合CICD系统来进行使用，所以gaocloud需要能够提供基本的`构建-部署`CICD流程支持，以提高使用友好性。
 
 ## 前提
 1. 项目git仓库，且仓库顶级目录下需要有`Dockerfile`文件
@@ -28,8 +28,8 @@ type WorkFlow struct {
 ```
 主要包含名称、Git信息、Image信息、自动部署开关、部署配置、状态信息（subtasks和status）几部分
 Git信息：仓库URL、用户名（可选）、密码（可选）
-Image信息：Image名称（类似zdnscloud/singlecloud，注意不能有http或https前缀）、镜像仓库用户名（必填）、镜像仓库密码（必填）
-部署配置：基本与singlecloud deployment一致，支持挂载pvc，加入服务网络等功能
+Image信息：Image名称（类似zdnscloud/gaocloud，注意不能有http或https前缀）、镜像仓库用户名（必填）、镜像仓库密码（必填）
+部署配置：基本与gaocloud deployment一致，支持挂载pvc，加入服务网络等功能
 状态信息：包含subtasks（子task的状态，目前子task最多有`build`和`deploy`）和status（该workflow的整体状态）
 >workflow的subtasks和status信息定义为该workflow下最近一个workflowtask的subtasks和status，若一个workflow没有任何workflowtask，则没有状态信息
 * 支持的操作：create、update、get、list、delete、emptytask（即清空该workflow下所有task，为action接口）

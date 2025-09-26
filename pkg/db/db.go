@@ -5,12 +5,11 @@ import (
 	"fmt"
 	"path"
 
-	"cement/log"
-	"kvzoo"
-	"kvzoo/client"
-	"kvzoo/server"
-
-	"config"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/config"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo/client"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo/server"
 )
 
 const (

@@ -23,11 +23,11 @@ web请求和api请求使用分离的验证流程
 jwt模块验证用户名和密码正确后，生成对应token，并将token放入session中
 
 ### API登录验证
-API用户访问url（apis/zcloud.cn/v1/users/:user_name?action=login)获取token，请求
+API用户访问url（apis/gaocloud.dev/v1/users/:user_name?action=login)获取token，请求
 的body段携带用户密码，验证成功后，返回token，之后的请求需要携带token在header中
 
 ## CAS验证
-在启动singlecloud的时候通过cas使能cas验证，参数是cas服务的地址
+在启动GaoCloud的时候通过cas使能cas验证，参数是cas服务的地址
 
 ### web认证
 系统检测到未验证的请求回自动跳转到cas服务的地址，并且把/web/casredirect作为cas
@@ -37,7 +37,7 @@ API用户访问url（apis/zcloud.cn/v1/users/:user_name?action=login)获取token
 ## 认证检查
 所有用户请求，除访问以下页面外，都会尝试认证用户
  - 静态资源: /asserts
- - websocket: /apis/ws.zcloud.cn
+ - websocket: /apis/ws.gaocloud.dev
  - web认证页面: /web
  - cas跳跳
 如果不能获取用户信息，对于除访问系统api和正要做web登陆的请求实现自动跳转
@@ -46,7 +46,7 @@ API用户访问url（apis/zcloud.cn/v1/users/:user_name?action=login)获取token
 通过验证的用户，将当前用户的用户名写入请求的上下文
 
 ## session管理
-由于singlecloud是一个企业的管理系统，注册使用的用户可控，所以session数据保存在内存中
+由于GaoCloud是一个企业的管理系统，注册使用的用户可控，所以session数据保存在内存中
 jwt的cookie名称为_jwt_session， cas模块的cookie名称为_cas_session
 
 ## 架构设计

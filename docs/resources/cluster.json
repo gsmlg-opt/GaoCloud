@@ -121,7 +121,7 @@
         "immutable"
       ]
     },
-    "singleCloudAddress": {
+    "gaoCloudAddress": {
       "type": "string",
       "description": [
         "required"
@@ -151,7 +151,7 @@
         "readonly"
       ]
     },
-    "zcloudVersion": {
+    "gaoCloudVersion": {
       "type": "string",
       "description": [
         "readonly"

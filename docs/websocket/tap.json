@@ -1,5 +1,5 @@
 {
-    "url": "/apis/ws.zcloud.cn/v1/clusters/:cluster/namespaces/:namespace/tap?resource_type=&resource_name=&to_resource_type=&to_resource_name=&method=&path=",
+    "url": "/apis/ws.gaocloud.dev/v1/clusters/:cluster/namespaces/:namespace/tap?resource_type=&resource_name=&to_resource_type=&to_resource_name=&method=&path=",
 
     "resourceFields": {
         "source": {"type": "tcpAddress"},

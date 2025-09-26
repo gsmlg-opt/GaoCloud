@@ -1,8 +1,8 @@
 package types
 
 import (
-	"gorest/resource"
-	"pkg/charts"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/pkg/charts"
 )
 
 type Chart struct {

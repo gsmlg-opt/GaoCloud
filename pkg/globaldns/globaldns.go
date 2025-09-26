@@ -9,12 +9,11 @@ import (
 	corev1 "k8s.io/api/core/v1"
 	k8stypes "k8s.io/apimachinery/pkg/types"
 
-	"cement/log"
-	"g53"
-	"gok8s/cache"
-
-	eb "pkg/eventbus"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/cement/log"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/cache"
+	eb "github.com/gsmlg-opt/GaoCloud/pkg/eventbus"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 const (

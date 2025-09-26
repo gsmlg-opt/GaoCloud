@@ -1,7 +1,7 @@
 package domaintree
 
 import (
-	"g53"
+	"github.com/gsmlg-opt/GaoCloud/g53"
 )
 
 type RBNodeFlag uint32

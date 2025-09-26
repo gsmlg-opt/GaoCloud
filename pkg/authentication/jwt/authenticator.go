@@ -9,11 +9,11 @@ import (
 	"sync"
 	"time"
 
-	"gorest"
-	resterr "gorest/error"
-	"kvzoo"
-	"pkg/authentication/session"
-	"pkg/types"
+	"github.com/gsmlg-opt/GaoCloud/gorest"
+	resterr "github.com/gsmlg-opt/GaoCloud/gorest/error"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/pkg/authentication/session"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 const (

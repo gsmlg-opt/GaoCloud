@@ -1,7 +1,7 @@
 package configure
 
 import (
-	ut "cement/unittest"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 	"os"
 	"reflect"
 	"testing"

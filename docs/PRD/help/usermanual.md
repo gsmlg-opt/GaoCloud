@@ -1,8 +1,8 @@
 # 1 概述
 
-Zcloud采用web方式进行管理，所有设置均通过web页面完成操作。地址为<u>https://<IP></u>，缺省管理用户名和密码为admin/zcloud。
+GaoCloud采用web方式进行管理，所有设置均通过web页面完成操作。地址为<u>https://<IP></u>，缺省管理用户名和密码为admin/gaocloud。
 
-![img](zcloud.png)
+![img](gaocloud.png)
 
 ## 1.1 场景一
 

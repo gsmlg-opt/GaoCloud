@@ -3,7 +3,7 @@ package types
 import (
 	"encoding/json"
 
-	"gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
 )
 
 type Application struct {

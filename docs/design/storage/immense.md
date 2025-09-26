@@ -85,7 +85,7 @@ func New(cli client.Client) *HandlerManager {
     监听Endpoints是针对cephfs需要根据mon的地址更新configmap交给csi使用
 pkg/controller/controller.go 
 ```
-ctrl := controller.New("zcloudStorage", c, scm)
+ctrl := controller.New("GaoCloudStorage", c, scm)
 ctrl.Watch(&storagev1.Cluster{})
 ctrl.Watch(&storagev1.Iscsi{})
 ctrl.Watch(&storagev1.Nfs{})

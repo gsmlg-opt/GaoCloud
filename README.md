@@ -144,7 +144,7 @@ go test ./pkg/...
 
 ## 🔗 API Documentation
 
-- RESTful API: `/apis/zcloud.cn/v1/`
+- RESTful API: `/apis/gaocloud.dev/v1/`
 - WebSocket endpoints for real-time features
 - Kubernetes-style resource patterns
 

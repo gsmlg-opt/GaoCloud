@@ -3,7 +3,7 @@ package set
 import (
 	"testing"
 
-	ut "cement/unittest"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 )
 
 func TestStringSetAddDelete(t *testing.T) {

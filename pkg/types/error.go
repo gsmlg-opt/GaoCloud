@@ -1,7 +1,7 @@
 package types
 
 import (
-	resterror "gorest/error"
+	resterror "github.com/gsmlg-opt/GaoCloud/gorest/error"
 )
 
 var (

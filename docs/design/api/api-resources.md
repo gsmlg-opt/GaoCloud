@@ -1,4 +1,4 @@
-singlecloud api
+GaoCloud api
 ======
 
 # Resources
@@ -10,7 +10,7 @@ Collection name is applications, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/applications
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/applications
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -33,7 +33,7 @@ Collection name is applications, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/applications
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/applications
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -139,7 +139,7 @@ Collection name is applications, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/applications/{application_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/applications/{application_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -155,7 +155,7 @@ Collection name is blockdevices, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/blockdevices
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/blockdevices
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -181,7 +181,7 @@ Collection name is charts, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/charts
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/charts
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -204,7 +204,7 @@ Collection name is charts, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/charts/{chart_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/charts/{chart_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -264,7 +264,7 @@ Collection name is clusters
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters
+		GET /apis/gaocloud.dev/v1/clusters
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -287,7 +287,7 @@ Collection name is clusters
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters
+		POST /apis/gaocloud.dev/v1/clusters
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -344,7 +344,7 @@ Collection name is clusters
 					"required": true,
 					"type": "string"
 				},
-				"singlecloudAddress": {
+				"gaocloudAddress": {
 					"required": true,
 					"type": "string"
 				},
@@ -506,7 +506,7 @@ Collection name is clusters
 				"serviceCidr": {
 					"type": "string"
 				},
-				"singleCloudAddress": {
+				"gaoCloudAddress": {
 					"type": "string"
 				},
 				"sshKey": {
@@ -640,7 +640,7 @@ Collection name is clusters
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -736,7 +736,7 @@ Collection name is clusters
 				"serviceCidr": {
 					"type": "string"
 				},
-				"singleCloudAddress": {
+				"gaoCloudAddress": {
 					"type": "string"
 				},
 				"sshKey": {
@@ -870,7 +870,7 @@ Collection name is clusters
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -883,7 +883,7 @@ Collection name is clusters
 * Request
   * Http Request
 		
-		PUT /apis/zcloud.cn/v1/clusters/{cluster_id}
+		PUT /apis/gaocloud.dev/v1/clusters/{cluster_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -984,7 +984,7 @@ Collection name is clusters
 				"serviceCidr": {
 					"type": "string"
 				},
-				"singleCloudAddress": {
+				"gaoCloudAddress": {
 					"type": "string"
 				},
 				"sshKey": {
@@ -1118,7 +1118,7 @@ Collection name is clusters
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}?action=cancel
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}?action=cancel
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -1131,7 +1131,7 @@ Collection name is clusters
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}?action=getkubeconfig
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}?action=getkubeconfig
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -1161,7 +1161,7 @@ Collection name is configmaps, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -1240,7 +1240,7 @@ Collection name is configmaps, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -1263,7 +1263,7 @@ Collection name is configmaps, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps/{configmap_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps/{configmap_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -1313,7 +1313,7 @@ Collection name is configmaps, its parents is namespace
 * Request
   * Http Request
 		
-		PUT /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps/{configmap_id}
+		PUT /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps/{configmap_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -1368,7 +1368,7 @@ Collection name is configmaps, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps/{configmap_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/configmaps/{configmap_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -1384,7 +1384,7 @@ Collection name is cronjobs, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/cronjobs
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/cronjobs
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -1407,7 +1407,7 @@ Collection name is cronjobs, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/cronjobs
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/cronjobs
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -1659,7 +1659,7 @@ Collection name is cronjobs, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/cronjobs/{cronjob_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/cronjobs/{cronjob_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -1812,7 +1812,7 @@ Collection name is cronjobs, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/cronjobs/{cronjob_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/cronjobs/{cronjob_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -1828,7 +1828,7 @@ Collection name is daemonsets, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -1851,7 +1851,7 @@ Collection name is daemonsets, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -2191,7 +2191,7 @@ Collection name is daemonsets, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -2400,7 +2400,7 @@ Collection name is daemonsets, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -2413,7 +2413,7 @@ Collection name is daemonsets, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}?action=history
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}?action=history
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -2438,7 +2438,7 @@ Collection name is daemonsets, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}?action=setImage
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}?action=setImage
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -2476,7 +2476,7 @@ Collection name is daemonsets, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}?action=rollback
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/daemonsets/{daemonset_id}?action=rollback
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -2506,7 +2506,7 @@ Collection name is deployments, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -2798,7 +2798,7 @@ Collection name is deployments, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -2821,7 +2821,7 @@ Collection name is deployments, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -2976,7 +2976,7 @@ Collection name is deployments, its parents is namespace
 * Request
   * Http Request
 		
-		PUT /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}
+		PUT /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -3143,7 +3143,7 @@ Collection name is deployments, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3156,7 +3156,7 @@ Collection name is deployments, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}?action=history
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}?action=history
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3181,7 +3181,7 @@ Collection name is deployments, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}?action=setImage
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}?action=setImage
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -3219,7 +3219,7 @@ Collection name is deployments, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}?action=rollback
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}?action=rollback
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -3249,7 +3249,7 @@ Collection name is ingresses, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/ingresses
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/ingresses
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -3342,7 +3342,7 @@ Collection name is ingresses, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/ingresses
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/ingresses
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3365,7 +3365,7 @@ Collection name is ingresses, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/ingresses/{ingress_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/ingresses/{ingress_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3421,7 +3421,7 @@ Collection name is ingresses, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/ingresses/{ingress_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/ingresses/{ingress_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3437,7 +3437,7 @@ Collection name is innerservices, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/innerservices
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/innerservices
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3463,7 +3463,7 @@ Collection name is jobs, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/jobs
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/jobs
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3486,7 +3486,7 @@ Collection name is jobs, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/jobs
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/jobs
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -3749,7 +3749,7 @@ Collection name is jobs, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/jobs/{job_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/jobs/{job_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3917,7 +3917,7 @@ Collection name is jobs, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/jobs/{job_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/jobs/{job_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3933,7 +3933,7 @@ Collection name is limitranges, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/limitranges
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/limitranges
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -3956,7 +3956,7 @@ Collection name is limitranges, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/limitranges
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/limitranges
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -4044,7 +4044,7 @@ Collection name is limitranges, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/limitranges/{limitrange_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/limitranges/{limitrange_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4099,7 +4099,7 @@ Collection name is limitranges, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/limitranges/{limitrange_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/limitranges/{limitrange_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4115,7 +4115,7 @@ Collection name is monitors, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/monitors
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/monitors
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4138,7 +4138,7 @@ Collection name is monitors, its parents is cluster
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/monitors
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/monitors
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -4226,7 +4226,7 @@ Collection name is monitors, its parents is cluster
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/monitors/{monitor_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/monitors/{monitor_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4242,7 +4242,7 @@ Collection name is namespaces, its parents is cluster
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -4290,7 +4290,7 @@ Collection name is namespaces, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4313,7 +4313,7 @@ Collection name is namespaces, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4349,7 +4349,7 @@ Collection name is namespaces, its parents is cluster
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4365,7 +4365,7 @@ Collection name is nodes, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/nodes
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/nodes
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4388,7 +4388,7 @@ Collection name is nodes, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/nodes/{node_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/nodes/{node_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4483,7 +4483,7 @@ Collection name is nodenetworks, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/nodenetworks
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/nodenetworks
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4509,7 +4509,7 @@ Collection name is outerservices, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/outerservices
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/outerservices
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4535,7 +4535,7 @@ Collection name is persistentvolumes, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/persistentvolumes
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/persistentvolumes
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4558,7 +4558,7 @@ Collection name is persistentvolumes, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/persistentvolumes/{persistentvolume_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/persistentvolumes/{persistentvolume_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4626,7 +4626,7 @@ Collection name is persistentvolumes, its parents is cluster
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/persistentvolumes/{persistentvolume_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/persistentvolumes/{persistentvolume_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4642,7 +4642,7 @@ Collection name is persistentvolumeclaims, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/persistentvolumeclaims
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/persistentvolumeclaims
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4665,7 +4665,7 @@ Collection name is persistentvolumeclaims, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/persistentvolumeclaims/{persistentvolumeclaim_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/persistentvolumeclaims/{persistentvolumeclaim_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4724,7 +4724,7 @@ Collection name is persistentvolumeclaims, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/persistentvolumeclaims/{persistentvolumeclaim_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/persistentvolumeclaims/{persistentvolumeclaim_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4740,7 +4740,7 @@ Collection name is pods, its parents is deployment daemonset statefulset job cro
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}/pods
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}/pods
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4763,7 +4763,7 @@ Collection name is pods, its parents is deployment daemonset statefulset job cro
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}/pods/{pod_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/deployments/{deployment_id}/pods/{pod_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -4989,7 +4989,7 @@ Collection name is podnetworks, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/podnetworks
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/podnetworks
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5015,7 +5015,7 @@ Collection name is registries
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/registries
+		GET /apis/gaocloud.dev/v1/registries
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5038,7 +5038,7 @@ Collection name is registries
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/registries
+		POST /apis/gaocloud.dev/v1/registries
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -5121,7 +5121,7 @@ Collection name is registries
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/registries/{registry_id}
+		DELETE /apis/gaocloud.dev/v1/registries/{registry_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5137,7 +5137,7 @@ Collection name is resourcequotas, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/resourcequotas
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/resourcequotas
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5160,7 +5160,7 @@ Collection name is resourcequotas, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/resourcequotas
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/resourcequotas
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -5253,7 +5253,7 @@ Collection name is resourcequotas, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/resourcequotas/{resourcequota_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/resourcequotas/{resourcequota_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5317,7 +5317,7 @@ Collection name is resourcequotas, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/resourcequotas/{resourcequota_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/resourcequotas/{resourcequota_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5333,7 +5333,7 @@ Collection name is secrets, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -5410,7 +5410,7 @@ Collection name is secrets, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5433,7 +5433,7 @@ Collection name is secrets, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets/{secret_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets/{secret_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5483,7 +5483,7 @@ Collection name is secrets, its parents is namespace
 * Request
   * Http Request
 		
-		PUT /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets/{secret_id}
+		PUT /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets/{secret_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -5538,7 +5538,7 @@ Collection name is secrets, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets/{secret_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/secrets/{secret_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5554,7 +5554,7 @@ Collection name is services, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/services
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/services
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -5682,7 +5682,7 @@ Collection name is services, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/services
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/services
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5705,7 +5705,7 @@ Collection name is services, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/services/{service_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/services/{service_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5781,7 +5781,7 @@ Collection name is services, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/services/{service_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/services/{service_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5797,7 +5797,7 @@ Collection name is servicenetworks, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/servicenetworks
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/servicenetworks
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -5823,7 +5823,7 @@ Collection name is statefulsets, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -6115,7 +6115,7 @@ Collection name is statefulsets, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -6138,7 +6138,7 @@ Collection name is statefulsets, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -6293,7 +6293,7 @@ Collection name is statefulsets, its parents is namespace
 * Request
   * Http Request
 		
-		PUT /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}
+		PUT /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -6453,7 +6453,7 @@ Collection name is statefulsets, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -6466,7 +6466,7 @@ Collection name is statefulsets, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}?action=history
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}?action=history
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -6491,7 +6491,7 @@ Collection name is statefulsets, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}?action=setImage
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}?action=setImage
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -6529,7 +6529,7 @@ Collection name is statefulsets, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}?action=rollback
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/statefulsets/{statefulset_id}?action=rollback
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -6559,7 +6559,7 @@ Collection name is storageclasses, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/storageclasses
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/storageclasses
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -6585,7 +6585,7 @@ Collection name is storageclusters, its parents is cluster
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/storageclusters
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/storageclusters
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -6747,7 +6747,7 @@ Collection name is storageclusters, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/storageclusters
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/storageclusters
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -6770,7 +6770,7 @@ Collection name is storageclusters, its parents is cluster
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/storageclusters/{storagecluster_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/storageclusters/{storagecluster_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -6907,7 +6907,7 @@ Collection name is storageclusters, its parents is cluster
 * Request
   * Http Request
 		
-		PUT /apis/zcloud.cn/v1/clusters/{cluster_id}/storageclusters/{storagecluster_id}
+		PUT /apis/gaocloud.dev/v1/clusters/{cluster_id}/storageclusters/{storagecluster_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -7057,7 +7057,7 @@ Collection name is storageclusters, its parents is cluster
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/storageclusters/{storagecluster_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/storageclusters/{storagecluster_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7073,7 +7073,7 @@ Collection name is udpingresses, its parents is namespace
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/udpingresses
+		POST /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/udpingresses
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -7138,7 +7138,7 @@ Collection name is udpingresses, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/udpingresses
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/udpingresses
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7161,7 +7161,7 @@ Collection name is udpingresses, its parents is namespace
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/udpingresses/{udpingress_id}
+		GET /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/udpingresses/{udpingress_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7206,7 +7206,7 @@ Collection name is udpingresses, its parents is namespace
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/clusters/{cluster_id}/namespaces/{namespace_id}/udpingresses/{udpingress_id}
+		DELETE /apis/gaocloud.dev/v1/clusters/{cluster_id}/namespaces/{namespace_id}/udpingresses/{udpingress_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7222,7 +7222,7 @@ Collection name is users
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/users
+		GET /apis/gaocloud.dev/v1/users
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7245,7 +7245,7 @@ Collection name is users
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/users
+		POST /apis/gaocloud.dev/v1/users
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -7330,7 +7330,7 @@ Collection name is users
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/users/{user_id}
+		GET /apis/gaocloud.dev/v1/users/{user_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7383,7 +7383,7 @@ Collection name is users
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/users/{user_id}
+		DELETE /apis/gaocloud.dev/v1/users/{user_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7396,7 +7396,7 @@ Collection name is users
 * Request
   * Http Request
 		
-		PUT /apis/zcloud.cn/v1/users/{user_id}
+		PUT /apis/gaocloud.dev/v1/users/{user_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -7477,7 +7477,7 @@ Collection name is users
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/users/{user_id}?action=login
+		POST /apis/gaocloud.dev/v1/users/{user_id}?action=login
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -7512,7 +7512,7 @@ Collection name is users
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/users/{user_id}?action=resetPassword
+		POST /apis/gaocloud.dev/v1/users/{user_id}?action=resetPassword
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -7542,7 +7542,7 @@ Collection name is userquotas
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/userquotas
+		GET /apis/gaocloud.dev/v1/userquotas
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7565,7 +7565,7 @@ Collection name is userquotas
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/userquotas
+		POST /apis/gaocloud.dev/v1/userquotas
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -7683,7 +7683,7 @@ Collection name is userquotas
 * Request
   * Http Request
 		
-		GET /apis/zcloud.cn/v1/userquotas/{userquota_id}
+		GET /apis/gaocloud.dev/v1/userquotas/{userquota_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7767,7 +7767,7 @@ Collection name is userquotas
 * Request
   * Http Request
 		
-		PUT /apis/zcloud.cn/v1/userquotas/{userquota_id}
+		PUT /apis/gaocloud.dev/v1/userquotas/{userquota_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -7889,7 +7889,7 @@ Collection name is userquotas
 * Request
   * Http Request
 		
-		DELETE /apis/zcloud.cn/v1/userquotas/{userquota_id}
+		DELETE /apis/gaocloud.dev/v1/userquotas/{userquota_id}
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
 * Response
@@ -7902,7 +7902,7 @@ Collection name is userquotas
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/userquotas/{userquota_id}?action=approval
+		POST /apis/gaocloud.dev/v1/userquotas/{userquota_id}?action=approval
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters
@@ -7927,7 +7927,7 @@ Collection name is userquotas
 * Request
   * Http Request
 		
-		POST /apis/zcloud.cn/v1/userquotas/{userquota_id}?action=reject
+		POST /apis/gaocloud.dev/v1/userquotas/{userquota_id}?action=reject
 		Authorization Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
   
   * Body Parameters

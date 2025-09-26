@@ -4,8 +4,8 @@ import (
 	"net"
 	"testing"
 
-	"cement/slice"
-	ut "cement/unittest"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 )
 
 type TestResult struct {

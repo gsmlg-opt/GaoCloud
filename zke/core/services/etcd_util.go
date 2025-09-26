@@ -13,7 +13,7 @@ import (
 	"github.com/gsmlg-opt/GaoCloud/zke/pkg/hosts"
 	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
 
-	etcdclient "github.com/coreos/etcd/client"
+	etcdclient "go.etcd.io/etcd/client/v3"
 )
 
 func getEtcdClient(ctx context.Context, etcdHost *hosts.Host, cert, key []byte) (etcdclient.Client, error) {

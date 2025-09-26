@@ -3,8 +3,8 @@ package rstore
 import (
 	"reflect"
 
-	"cement/reflector"
-	"cement/stringtool"
+	"github.com/gsmlg-opt/GaoCloud/cement/reflector"
+	"github.com/gsmlg-opt/GaoCloud/cement/stringtool"
 )
 
 type ResourceType string

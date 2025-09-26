@@ -1,5 +1,5 @@
 
-singlecloud api
+GaoCloud api
 ======
 
 # Terminology
@@ -20,26 +20,26 @@ singlecloud api
 
 * Action: 对资源的一种操作，使用POST方式，但是又不是像POST添加资源的操作，例如Login这种特殊的操作，其中字段name为Action名字，input为Action的参数，output为Action返回的结果
 
-* JSON Web Tokens（JWT）: 是一个开放标准（rfc 7519） 定义的一种紧凑的、自包含的方式在json对象之间安全地传输信息。因为它是数字签名的，所以它是可以验证并且可信的。jwt可以使用密钥（使用hmac算法）或使用rsa或ecdsa的公钥/私钥对进行签名。用户通过使用user的login接口，传递正确的用户名和密码哈希值获取token，密码的哈希算法是sha1，然后使用16进制编码，后续除login以外的请求都要带上token，服务端会根据token验证有效性。携带token的方式是设置HTTP Header的Authorization值，Authorization的值为 Bearer+空格+token，admin的默认密码为zcloud，编码后为：0192309fba8c6f0929b5b00867ebccac9a39e34e, curl案例如下：
+* JSON Web Tokens（JWT）: 是一个开放标准（rfc 7519） 定义的一种紧凑的、自包含的方式在json对象之间安全地传输信息。因为它是数字签名的，所以它是可以验证并且可信的。jwt可以使用密钥（使用hmac算法）或使用rsa或ecdsa的公钥/私钥对进行签名。用户通过使用user的login接口，传递正确的用户名和密码哈希值获取token，密码的哈希算法是sha1，然后使用16进制编码，后续除login以外的请求都要带上token，服务端会根据token验证有效性。携带token的方式是设置HTTP Header的Authorization值，Authorization的值为 Bearer+空格+token，admin的默认密码为GaoCloud，编码后为：2bbf183492194f2ed7331541a8c886179373e343, curl案例如下：
 
 		curl -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
 
 
 # URL
-  * 资源URL由groupPrefix、APIVersion和资源父子关系组成, 目前支持的groupPrefix只有/apis， APIVersion包含group和version两个字段，group目前只支持zcloud.cn，version为v1
-  * 如果资源是顶级资源，没有父资源，如cluster，自动生成URL为 /apis/zcloud.cn/v1/clusters
-  * 如果资源只有一个父资源，如namespace父资源为cluster，那么自动生成URL为 /apis/zcloud.cn/v1/clusters/cluster_id/namespaces
+  * 资源URL由groupPrefix、APIVersion和资源父子关系组成, 目前支持的groupPrefix只有/apis， APIVersion包含group和version两个字段，group目前只支持gaocloud.dev，version为v1
+  * 如果资源是顶级资源，没有父资源，如cluster，自动生成URL为 /apis/gaocloud.dev/v1/clusters
+  * 如果资源只有一个父资源，如namespace父资源为cluster，那么自动生成URL为 /apis/gaocloud.dev/v1/clusters/cluster_id/namespaces
   * 如果资源有多个父资源，那么会自动生成多个URL， 如pod父资源有deployment、daemonset、statefulset，自动生成的URL为
   
-  /apis/zcloud.cn/v1/clusters/cluster_id/namespaces/namespace_id/deployments/deployment_id/pods 
-  /apis/zcloud.cn/v1/clusters/cluster_id/namespaces/namespace_id/daemonsets/daemonset_id/pods 
-  /apis/zcloud.cn/v1/clusters/cluster_id/namespaces/namespace_id/statefulsets/statefulset_id/pods
+  /apis/gaocloud.dev/v1/clusters/cluster_id/namespaces/namespace_id/deployments/deployment_id/pods
+  /apis/gaocloud.dev/v1/clusters/cluster_id/namespaces/namespace_id/daemonsets/daemonset_id/pods
+  /apis/gaocloud.dev/v1/clusters/cluster_id/namespaces/namespace_id/statefulsets/statefulset_id/pods
     
 # Operations
 
 * Create Operation: 创建一个Resource
   * Request: 
-    * HTTP Method: POST http://host/apis/zcloud.cn/v1/{collection_name}
+    * HTTP Method: POST http://host/apis/gaocloud.dev/v1/{collection_name}
     * Http Header 中使用Authorization Bearer方式携带用户密码 
     * body parameters: 所有参数定义fields中，如果有嵌套结构，则子字段放在subResources中
   * Response: 
@@ -47,13 +47,13 @@ singlecloud api
     * body: 返回一个Resource 
 * Delete Operation: 删除一个已存在的Resource
    * Request: 
-  	* HTTP Method: DELETE http://host/apis/zcloud.cn/v1/{collection_name}/{resource_id} 
+	* HTTP Method: DELETE http://host/apis/gaocloud.dev/v1/{collection_name}/{resource_id}
   	* Http Header 中使用Authorization Bearer方式携带用户密码 
   * Response: 
     * status code: 204 No Content 或者其他错误code  
 * Update Operation: 更新一个已存在的Resource属性，目前只支持全量更新
   * Request: 
-  	* HTTP Method: PUT http://host/apis/zcloud.cn/v1/{collection_name}/{resource_id} 
+	* HTTP Method: PUT http://host/apis/gaocloud.dev/v1/{collection_name}/{resource_id}
   	* Http Header 中使用Authorization Bearer方式携带用户密码 
     * body parameters: 所有参数定义fields中，如果有嵌套结构，则子字段放在subResources中
   * Response: 
@@ -61,21 +61,21 @@ singlecloud api
     * body: 返回更新后的Resource 
 * List Operation: 返回一种类型Resource的Collection
   * Request: 
-  	* HTTP Method: GET http://host/apis/zcloud.cn/v1/{collection_name}
+	* HTTP Method: GET http://host/apis/gaocloud.dev/v1/{collection_name}
   	* Http Header 中使用Authorization Bearer方式携带用户密码 
   * Response: 
     * status code: 200 OK 或者其他错误code
     * body: 返回一个collection
 * Get Operation: 获取一个Resource
   * Request: 
-  	* HTTP Method: GET http://host/apis/zcloud.cn/v1/{collection_name}/{resource_id} 
+	* HTTP Method: GET http://host/apis/gaocloud.dev/v1/{collection_name}/{resource_id}
   	* Http Header 中使用Authorization Bearer方式携带用户密码 
   * Response: 
     * status code: 200 OK 或者其他错误code
     * body: 返回一个Resource
 * Action Operation: 执行一种action操作
   * Request:
-    * HTTP Method: POST http://host/apis/zcloud.cn/v1/{collection_name}/{resource_id}?action={action_name}
+    * HTTP Method: POST http://host/apis/gaocloud.dev/v1/{collection_name}/{resource_id}?action={action_name}
     * Http Header 中使用Authorization Bearer方式携带用户密码 
     * body parameters: 一个object，定义需要的字段
   * Response: 
@@ -102,11 +102,11 @@ api的应答会包含Http status code，请求成功会返回2xx，请求失败�
 
 		{
 			"links": {
-        		"collection": "http://host/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets",
-        		"pods": "http://host/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets/sts123/pods",
-        		"remove": "http://host/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets/sts123",
-        		"self": "http://host/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets/sts123",
-        		"update": "http://host/apis/zcloud.cn/v1/clusters/beijing/namespaces/default/statefulsets/sts123"
+			"collection": "http://host/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets",
+			"pods": "http://host/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets/sts123/pods",
+			"remove": "http://host/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets/sts123",
+			"self": "http://host/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets/sts123",
+			"update": "http://host/apis/gaocloud.dev/v1/clusters/beijing/namespaces/default/statefulsets/sts123"
     		}
     	} 
    
@@ -118,14 +118,14 @@ api的应答会包含Http status code，请求成功会返回2xx，请求失败�
     * 如果资源有子资源，如statefulset的是pod父资源，links中会包含pod的collection，即pods
 
 # Example
-在集群zcloud的default命名空间下创建一个deployment
+在集群gaocloud的default命名空间下创建一个deployment
 
 * 使用admin用户登录服务端
   * Request	
 		
-		curl POST http://10.0.0.140:1234/apis/zcloud.cn/v1/users/admin?action=login
+		curl POST http://10.0.0.140:1234/apis/gaocloud.dev/v1/users/admin?action=login
 		{
-			"password": "0192309fba8c6f0929b5b00867ebccac9a39e34e"
+			"password": "2bbf183492194f2ed7331541a8c886179373e343"
 		}
   * Response
   
@@ -137,7 +137,7 @@ api的应答会包含Http status code，请求成功会返回2xx，请求失败�
   * Request 
 
 		curl -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
-		POST http://host/apis/zcloud.cn/v1/clusters/zcloud/namespaces/default/deployments
+		POST http://host/apis/gaocloud.dev/v1/clusters/gaocloud/namespaces/default/deployments
 		{
 			"name": "dm123",
 			"replicas": 1,
@@ -155,11 +155,11 @@ api的应答会包含Http status code，请求成功会返回2xx，请求失败�
     		"id": "dm123",
     		"type": "deployment",
     		"links": {
-        		"collection": "http://host/apis/zcloud.cn/v1/clusters/zcloud/namespaces/default/deployments",
-        		"pods": "http://host/apis/zcloud.cn/v1/clusters/zcloud/namespaces/default/deployments/dm123/pods",
-        		"remove": "http://host/apis/zcloud.cn/v1/clusters/zcloud/namespaces/default/deployments/dm123",
-        		"self": "http://host/apis/zcloud.cn/v1/clusters/zcloud/namespaces/default/deployments/dm123",
-        		"update": "http://host/apis/zcloud.cn/v1/clusters/zcloud/namespaces/default/deployments/dm123"
+			"collection": "http://host/apis/gaocloud.dev/v1/clusters/gaocloud/namespaces/default/deployments",
+			"pods": "http://host/apis/gaocloud.dev/v1/clusters/gaocloud/namespaces/default/deployments/dm123/pods",
+			"remove": "http://host/apis/gaocloud.dev/v1/clusters/gaocloud/namespaces/default/deployments/dm123",
+			"self": "http://host/apis/gaocloud.dev/v1/clusters/gaocloud/namespaces/default/deployments/dm123",
+			"update": "http://host/apis/gaocloud.dev/v1/clusters/gaocloud/namespaces/default/deployments/dm123"
     		},
     		"creationTimestamp": null,
     		"name": "dm123",

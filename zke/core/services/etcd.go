@@ -17,7 +17,7 @@ import (
 	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
 	"github.com/gsmlg-opt/GaoCloud/zke/types"
 
-	etcdclient "github.com/coreos/etcd/client"
+	etcdclient "go.etcd.io/etcd/client/v3"
 	"github.com/docker/docker/api/types/container"
 	"github.com/pkg/errors"
 )

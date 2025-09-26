@@ -5,9 +5,9 @@ import (
 	"sync"
 	"time"
 
-	resttypes "gorest/resource"
-	"kvzoo"
-	"pkg/types"
+	resttypes "github.com/gsmlg-opt/GaoCloud/gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 const (

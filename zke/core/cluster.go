@@ -19,7 +19,7 @@ import (
 	"github.com/gsmlg-opt/GaoCloud/zke/pkg/log"
 	"github.com/gsmlg-opt/GaoCloud/zke/pkg/util"
 	"github.com/gsmlg-opt/GaoCloud/zke/types"
-	"github.com/gsmlg-opt/gok8s/client/config"
+	"github.com/gsmlg-opt/GaoCloud/gok8s/client/config"
 
 	dockertypes "github.com/docker/docker/api/types"
 	"gopkg.in/yaml.v2"

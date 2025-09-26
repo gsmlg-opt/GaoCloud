@@ -1,6 +1,6 @@
 # workload metrics
 ## 概要
-workload可以暴露自己的metrics，通过p配置pod暴露出来的metric port和path，就可以从pod获取出workload所有的metrics，由于需要通过pod的ip和port获取metrics，所以singlecloud通过zcloud proxy向cluster agent请求workload的metrics
+workload可以暴露自己的metrics，通过p配置pod暴露出来的metric port和path，就可以从pod获取出workload所有的metrics，由于需要通过pod的ip和port获取metrics，所以GaoCloud通过gaocloud proxy向cluster agent请求workload的metrics
 
 ## 详细设计
 ### Metric资源

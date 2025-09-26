@@ -1,9 +1,9 @@
 package jwt
 
 import (
-	"kvzoo"
-	"pkg/types"
-	"pkg/db"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/pkg/db"
+	"github.com/gsmlg-opt/GaoCloud/pkg/types"
 )
 
 var (

@@ -5,7 +5,7 @@ import (
 	"net"
 	"testing"
 
-	ut "cement/unittest"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 )
 
 func TestRandIP(t *testing.T) {

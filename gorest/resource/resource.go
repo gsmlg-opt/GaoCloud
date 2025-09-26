@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"gorest/util"
+	"github.com/gsmlg-opt/GaoCloud/gorest/util"
 )
 
 type ResourceLinkType string

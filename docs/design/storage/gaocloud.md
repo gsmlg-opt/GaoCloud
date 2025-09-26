@@ -3,7 +3,7 @@
 ### 接口
 list
 ### 原理
-1. 通过zcloud-proxy向集群内的cluster-agent发出blockdevices的请求，获取主机上所有块设备信息
+1. 通过gaocloud-proxy向集群内的cluster-agent发出blockdevices的请求，获取主机上所有块设备信息
 2. 去除角色是controlplane、etcd的主机
 3. 去除没有块设备的主机
 4. 判断块设备
@@ -56,7 +56,7 @@ type StorageHandle interface {
 #### Get
 从db中获取所有storage及其type，根据type调用不同的存储handle返回详细
 
-- 通过zcloud-proxy向集群内的cluster-agent发出storages/storageclass的请求，获取pv的信息
+- 通过gaocloud-proxy向集群内的cluster-agent发出storages/storageclass的请求，获取pv的信息
 - 根据CRD 的信息计算节点容量和状态
 
 #### Create

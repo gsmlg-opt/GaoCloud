@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	ut "cement/unittest"
+	ut "github.com/gsmlg-opt/GaoCloud/cement/unittest"
 )
 
 const defaultTtl = 2 * time.Second

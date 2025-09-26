@@ -5,11 +5,11 @@ import (
 	"strconv"
 	"strings"
 
-	"g53"
-	"vanguard/httpcmd"
-	"vanguard/resolver/auth"
-	"vanguard/server"
-	view "vanguard/viewselector"
+	"github.com/gsmlg-opt/GaoCloud/g53"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/httpcmd"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/resolver/auth"
+	"github.com/gsmlg-opt/GaoCloud/vanguard/server"
+	view "github.com/gsmlg-opt/GaoCloud/vanguard/viewselector"
 )
 
 const (

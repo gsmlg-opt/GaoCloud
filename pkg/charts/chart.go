@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"strings"
 
-	"cement/slice"
+	"github.com/gsmlg-opt/GaoCloud/cement/slice"
 )
 
 const (

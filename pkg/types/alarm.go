@@ -1,7 +1,7 @@
 package types
 
 import (
-	"gorest/resource"
+	"github.com/gsmlg-opt/GaoCloud/gorest/resource"
 )
 
 const (

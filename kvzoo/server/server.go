@@ -3,9 +3,9 @@ package server
 import (
 	"net"
 
-	"kvzoo"
-	"kvzoo/backend/bolt"
-	pb "kvzoo/proto"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo"
+	"github.com/gsmlg-opt/GaoCloud/kvzoo/backend/bolt"
+	pb "github.com/gsmlg-opt/GaoCloud/kvzoo/proto"
 	"google.golang.org/grpc"
 )
 

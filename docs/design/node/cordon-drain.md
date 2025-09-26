@@ -8,7 +8,7 @@
 cordon、drain、uncordon均为node的`action`操作。
 * cordon
     * 含义：停止向node调度pod
-    * 实现方式：将node的unschedulable属性置为true（k8s会自行为node添加NoSchedule的taint）,此时singlecloud get node的状态为`cordoned`
+    * 实现方式：将node的unschedulable属性置为true（k8s会自行为node添加NoSchedule的taint）,此时gaocloud get node的状态为`cordoned`
 ```yaml
 spec:
   podCIDR: 10.42.1.0/24
@@ -20,7 +20,7 @@ spec:
 ```
 * drain
     * 含义：停止向node调度pod同时驱逐node上已运行的pod
-    * 实现方式：将node的unschedulable属性置为true同时为node添加effect为NoExecute的taint，此时singlecloud get node的状态为`drained`
+    * 实现方式：将node的unschedulable属性置为true同时为node添加effect为NoExecute的taint，此时gaocloud get node的状态为`drained`
 ```yaml
 spec:
   podCIDR: 10.42.1.0/24
@@ -29,7 +29,7 @@ spec:
     key: node.kubernetes.io/unschedulable
     timeAdded: "2019-10-28T07:47:49Z"
   - effect: NoExecute
-    key: node.zcloud.cn/unexcutable
+    key: node.gaocloud.dev/unexcutable
     timeAdded: "2019-10-28T07:47:50Z"
   unschedulable: true
 ```
